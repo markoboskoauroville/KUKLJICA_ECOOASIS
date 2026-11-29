@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Rebuild mantra/ (the unlisted sheets page at /mantra) from the reels repo's sheets/.
+One command:  tools/sync_mantra.sh [REELS_REPO]   then commit and push; the workflow deploys.
+Reads sheets/OVERVIEW.html, removes what must not be public (cadastral note, credit figures, local
+paths, 'for Marko' decisions), makes web-sized pictures (preview p/, larger i/), adds noindex."""
+import os, re, sys
+from PIL import Image
+REELS = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "~/Developer/MANTRA_ISHVARA_VIDEO_REELS")
+SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SH, OUT = f"{REELS}/sheets", f"{SITE}/mantra"
+html = open(f"{SH}/OVERVIEW.html", encoding="utf-8").read()
+
+# ---- 1. text that must not be published
+html = re.sub(r'<section id="more">.*?</section>', '', html, flags=re.S)           # open decisions, cadastral note
+html = html.replace('<a href="#more">Open</a>', '')
+html = re.sub(r'<p><b>Sheets?\.</b>.*?</p>', '', html, flags=re.S)                   # local file paths
+m = re.search(r'<p class="note">SPEND AND RECORD.*?(NOT MADE.*?)</p>', html, flags=re.S)  # credit figures
+if m:
+    html = html.replace(m.group(0), '<p class="note">' + m.group(1) + '</p>')
+html = re.sub(r'\s*\([^()]*\bcredits?\)', '', html)
+html = re.sub(r', about \d+ credits each', '', html)
+html = html.replace('Texts as written in sheets/*/INDEX.txt, SPACES.txt, MAP.txt and CONTINUITY.txt. Click any picture for the full PNG.',
+                    'The look of the places, the people and the things of the Kukljica EcoOasis films, with the verdict and the known flaws of every sheet. All pictures are AI-made; click one for a larger view.')
+html = re.sub(r'\b(sheets/)(?=[\w*])', '', html)
+FORBIDDEN = [r'Marko', r'\bcredits?\b', r'[Bb]alance \d', r'cadastral', r'0\.52', r'/Users/', r'~/', r'higgsfield account', r'\bDrive\b']
+for pat in FORBIDDEN:
+    mm = re.search(pat, html)
+    if mm:
+        sys.exit(f"FATAL: '{mm.group(0)}' still in the page: ..{re.sub('<[^>]+>', '', html[max(0, mm.start()-80):mm.end()+80])}..")
+
+# ---- 2. pictures: href "dir/name.png" -> i/dir__name.jpg (large), preview -> p/dir__name.jpg
+os.makedirs(f"{OUT}/p", exist_ok=True); os.makedirs(f"{OUT}/i", exist_ok=True)
+def need(src, dst):
+    return not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src)
+def make(src, dst, maxside, q):
+    if not need(src, dst): return
+    im = Image.open(src).convert("RGB"); im.thumbnail((maxside, maxside), Image.LANCZOS)
+    im.save(dst, quality=q, optimize=True, progressive=True)
+used = set()
+def img_for(href):
+    key = href.replace("/", "__").rsplit(".", 1)[0]
+    src = f"{SH}/{href}"
+    if not os.path.exists(src): print("missing", href); return None
+    make(src, f"{OUT}/p/{key}.jpg", 1100, 78); make(src, f"{OUT}/i/{key}.jpg", 2400, 85)
+    used.add(key); return key
+def fig(mo):
+    href = mo.group(1); key = img_for(href)
+    if not key: return mo.group(0)
+    return mo.group(0).replace(f'href="{href}"', f'href="i/{key}.jpg"').replace(re.search(r'src="[^"]*"', mo.group(0)).group(0), f'src="p/{key}.jpg"')
+html = re.sub(r'<a href="([^"#]+\.(?:png|jpg))" target="_blank"><img [^>]*></a>', fig, html)
+# drop pictures of earlier runs that the page no longer uses
+for d in ("p", "i"):
+    for f in os.listdir(f"{OUT}/{d}"):
+        if f.rsplit(".", 1)[0] not in used: os.remove(f"{OUT}/{d}/{f}")
+
+# ---- 3. unlisted: noindex in the page itself
+head = ('<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">'
+        '<meta name="viewport" content="width=device-width,initial-scale=1">')
+html = re.sub(r'<meta name="viewport"[^>]*>', '', html, count=1)
+html = html.replace('<head>', '<head>' + head, 1)
+html = re.sub(r'<title>.*?</title>', '<title>Sheets</title>', html, count=1)
+html = html.replace('target="_blank"', 'target="_blank" rel="noopener noreferrer"')
+open(f"{OUT}/index.html", "w", encoding="utf-8").write(html)
+size = sum(os.path.getsize(f"{r}/{f}") for r, _, fs in os.walk(OUT) for f in fs)
+print(f"mantra/ rebuilt: {len(used)} pictures, {size/1e6:.1f} MB")

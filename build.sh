@@ -4,6 +4,8 @@ rm -rf dist && mkdir -p dist
 cp index.html dist/
 cp -r img dist/
 cp -r tri dist/
+cp -r mantra dist/
+cp _headers dist/
 touch dist/.nojekyll
 [ -f dist/index.html ] || { echo "FATAL: index.html missing from dist"; exit 1; }
 if [ -e dist/arhiva ]; then echo "FATAL: arhiva je u dist/, to se ne objavljuje"; exit 1; fi
