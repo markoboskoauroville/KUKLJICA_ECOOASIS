@@ -181,6 +181,7 @@ ol.steps li b{display:block;font-family:var(--mono);font-size:10px;letter-spacin
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;margin:34px 0}
 .gal figure{margin:0}
 .gal.future{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.gal.future img{width:100%;aspect-ratio:2.7/1;object-fit:cover;display:block}
 @media(max-width:420px){.gal.future{grid-template-columns:minmax(0,1fr)}}
 .gal.real img{width:100%;aspect-ratio:4/3;object-fit:cover}
 
@@ -1512,7 +1513,7 @@ const FUTURE=[
 ];
 function buildFuture(){
   document.getElementById('futurelist').innerHTML=FUTURE.map(f=>{const n=L(f[1],f[2]);
-    return `<figure><a href="img/future/${f[0]}.jpg" target="_blank" rel="noopener"><img src="img/future/${f[0]}.jpg" alt="${n}" loading="lazy" style="width:100%;height:auto;display:block"></a><figcaption>${n}</figcaption></figure>`}).join('');
+    return `<figure><a href="img/future/${f[0]}.jpg" target="_blank" rel="noopener"><img src="img/future/${f[0]}.jpg" alt="${n}" loading="lazy"></a><figcaption>${n}</figcaption></figure>`}).join('');
 }
 
 function apply(){
