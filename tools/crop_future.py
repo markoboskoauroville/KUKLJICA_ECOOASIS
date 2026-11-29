@@ -7,17 +7,20 @@ from PIL import Image
 import numpy as np
 REELS = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "~/Developer/MANTRA_ISHVARA_VIDEO_REELS")
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-# slug -> sheet file. Left out for now (being remade): S00 bay view, S40 five elements garden, S70 sound temple.
+# slug -> sheet file, in the order of the walk (bay view first, temple last).
 PLACES = {
+    "bay": "S00_ESTABLISHING_BAY_VIEW",
     "gate": "S01_P01_GATE",
     "food": "S10_L1_FOOD_TERRACES_AND_LONG_TABLE",
     "fire": "S20_L2_FIRE_CIRCLE_AT_DUSK",
     "village": "S22_L2_BUNJA_VILLAGE_AT_DUSK",
     "crafts": "S30_L3_CRAFTS_YARD",
+    "garden": "S40_L4_FIVE_ELEMENTS_GARDEN_CENTRE",
     "stones": "S41_L4_CIRCLE_OF_TWELVE_STONES_AND_FIG_REST",
     "drum": "S50_L5_DRUM_TERRACE",
     "amphi": "S60_L6_AMPHITHEATRE_BLUE_HOUR",
     "bunja-out": "S80_BUNJA_EXTERIOR",
+    "temple": "S70_L7_SOUND_TEMPLE_LAST_LIGHT",
     "bunja-in": ("S81_BUNJA_INTERIOR", (12, 486, 444, 762)),  # its large view repeats the exterior; the interior is panel 1
 }
 # extra trim in px (top, bottom, left, right) after the gutter cut, per slug, from SPACES.txt flaws

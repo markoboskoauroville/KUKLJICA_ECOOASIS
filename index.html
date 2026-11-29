@@ -748,7 +748,7 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
 /* ============================ i18n ============================ */
 const T = {
 en:{
-"fut.kicker":"Visualization of the future","fut.h":"The finished place, walked from the sea up","fut.p":"One walk through the places as they could stand when the work is done: the gate on the shore, the food terraces, the fire circle, the bunje, the crafts yard, the twelve stones, the drum terrace and the amphitheatre. Tap a picture to open it larger.","fut.note":"These are AI-made visualizations of the planned place, not photographs. The real land is in the gallery below.",
+"fut.kicker":"Visualization of the future","fut.h":"The finished place, walked from the sea up","fut.p":"One walk through the places as they could stand when the work is done: the whole place seen from the bay, the gate on the shore, the food terraces, the fire circle on the headland, the bunje, the crafts yard, the five elements garden, the twelve stones, the drum terrace, the amphitheatre and, last, the sound temple on the hill Čelinjak. Tap a picture to open it larger.","fut.note":"These are AI-made visualizations of the planned place, not photographs. The real land is in the gallery below.",
 "gal.kicker":"Photo gallery","gal.h":"Views of the land","gal.c1":"Over the macchia to the sea and the small islands, an overcast December noon (17 December 2025).",
 "credit.kacan":"Aerial photographs by Boris Kačan · boriskacan.com · used with permission",
 "land.cap2":"The headland and the tombolo that joins it to the rest of the land. The pale line is the beach path.",
@@ -953,7 +953,7 @@ en:{
 "foot.sources":"Sources: boriskacan.com · sadhanaforest.org · dragodid.org · suhozid.hr · geaviva.net · auroville.org"
 },
 hr:{
-"fut.kicker":"Vizualizacija budućnosti","fut.h":"Gotovo mjesto, šetnja od mora prema gore","fut.p":"Jedna šetnja kroz mjesta kakva bi mogla stajati kad posao bude gotov: vrata na obali, terase za hranu, krug vatre, bunje, zanatsko dvorište, dvanaest kamenova, terasa bubnjeva i amfiteatar. Dodirnite sliku da je otvorite veću.","fut.note":"Ovo su vizualizacije napravljene umjetnom inteligencijom, prikaz planiranog mjesta, a ne fotografije. Prava zemlja je u galeriji ispod.",
+"fut.kicker":"Vizualizacija budućnosti","fut.h":"Gotovo mjesto, šetnja od mora prema gore","fut.p":"Jedna šetnja kroz mjesta kakva bi mogla stajati kad posao bude gotov: cijelo mjesto iz uvale, vrata na obali, terase za hranu, krug vatre na rtu, bunje, zanatsko dvorište, vrt pet elemenata, dvanaest kamenova, terasa bubnjeva, amfiteatar i, na kraju, hram zvuka na brdu Čelinjak. Dodirnite sliku da je otvorite veću.","fut.note":"Ovo su vizualizacije napravljene umjetnom inteligencijom, prikaz planiranog mjesta, a ne fotografije. Prava zemlja je u galeriji ispod.",
 "gal.kicker":"Fotogalerija","gal.h":"Pogledi na posjed","gal.c1":"Preko makije prema moru i otočićima, oblačno prosinačko podne (17. prosinca 2025.).",
 "credit.kacan":"Zračne fotografije Boris Kačan · boriskacan.com · objavljeno uz dopuštenje",
 "land.cap2":"Rt i prevlaka koja ga spaja s ostatkom zemlje. Svijetla crta je put po žalu.",
@@ -1496,16 +1496,19 @@ function paint(){
 /* Visualization of the future: one line per place, in the order of the walk. Picture = img/future/<slug>.jpg
    (made by tools/crop_future.py). Adding a place = one line here + one line in that script. */
 const FUTURE=[
+ ["bay","The whole place from the bay: the headland and the hill","Cijelo mjesto iz uvale: rt i brdo"],
  ["gate","Gate on the shore","Vrata na obali"],
  ["food","Food terraces and the long table","Terase za hranu i dugi stol"],
- ["fire","Fire circle at dusk","Krug vatre u sumrak"],
+ ["fire","Fire circle on the headland at dusk","Krug vatre na rtu u sumrak"],
  ["village","Bunja village at dusk","Selo bunja u sumrak"],
  ["crafts","Crafts yard","Zanatsko dvorište"],
+ ["garden","The five elements garden","Vrt pet elemenata"],
  ["stones","Circle of twelve stones","Krug dvanaest kamenova"],
  ["drum","Drum terrace","Terasa bubnjeva"],
  ["amphi","Amphitheatre at blue hour","Amfiteatar u plavom satu"],
  ["bunja-out","Bunja, outside","Bunja izvana"],
  ["bunja-in","Bunja, inside","Bunja iznutra"],
+ ["temple","Sound temple on the summit of Čelinjak","Hram zvuka na vrhu Čelinjaka"],
 ];
 function buildFuture(){
   document.getElementById('futurelist').innerHTML=FUTURE.map(f=>{const n=L(f[1],f[2]);

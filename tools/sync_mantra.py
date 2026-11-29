@@ -36,10 +36,15 @@ def make(src, dst, maxside, q):
     if not need(src, dst): return
     im = Image.open(src).convert("RGB"); im.thumbnail((maxside, maxside), Image.LANCZOS)
     im.save(dst, quality=q, optimize=True, progressive=True)
+# the public master map has no cadastral parcels (red dashed) and no legend line for them: sheets/map/tools/build_map.py with PUBLIC_MAP=1
+PUB = f"{SH}/map/MASTER_MAP_public.png"
+if not os.path.exists(PUB) or os.path.getmtime(PUB) < os.path.getmtime(f"{SH}/map/MASTER_MAP.png") or os.path.getmtime(PUB) < os.path.getmtime(f"{SH}/map/tools/build_map.py"):
+    import subprocess
+    subprocess.run([sys.executable, "-I", f"{SH}/map/tools/build_map.py"], env={**os.environ, "PUBLIC_MAP": "1"}, check=True, stdout=subprocess.DEVNULL)
 used = set()
 def img_for(href):
     key = href.replace("/", "__").rsplit(".", 1)[0]
-    src = f"{SH}/{href}"
+    src = PUB if href == "map/MASTER_MAP.png" else f"{SH}/{href}"
     if not os.path.exists(src): print("missing", href); return None
     make(src, f"{OUT}/p/{key}.jpg", 1100, 78); make(src, f"{OUT}/i/{key}.jpg", 2400, 85)
     used.add(key); return key
@@ -47,6 +52,10 @@ def fig(mo):
     href = mo.group(1); key = img_for(href)
     if not key: return mo.group(0)
     return mo.group(0).replace(f'href="{href}"', f'href="i/{key}.jpg"').replace(re.search(r'src="[^"]*"', mo.group(0)).group(0), f'src="p/{key}.jpg"')
+def drop_missing(mo):   # a picture that was renamed or removed in the reels repo (for example *_v1): its figure goes
+    if os.path.exists(f"{SH}/{mo.group(1)}"): return mo.group(0)
+    print("dropped missing", mo.group(1)); return ""
+html = re.sub(r'<figure[^>]*><a href="([^"#]+\.(?:png|jpg))".*?</figure>', drop_missing, html, flags=re.S)
 html = re.sub(r'<a href="([^"#]+\.(?:png|jpg))" target="_blank"><img [^>]*></a>', fig, html)
 # drop pictures of earlier runs that the page no longer uses
 for d in ("p", "i"):
