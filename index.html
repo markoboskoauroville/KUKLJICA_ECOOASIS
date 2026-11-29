@@ -181,6 +181,8 @@ ol.steps li b{display:block;font-family:var(--mono);font-size:10px;letter-spacin
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px;margin:34px 0}
 .gal figure{margin:0}
 .gal.future{grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+.gal.photos{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.gal.photos img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
 .gal.future img{width:100%;aspect-ratio:2.7/1;object-fit:cover;display:block}
 @media(max-width:420px){.gal.future{grid-template-columns:minmax(0,1fr)}}
 .gal.real img{width:100%;aspect-ratio:4/3;object-fit:cover}
@@ -232,6 +234,9 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
       <a href="#plate" data-i18n="nav.plate"></a>
       <a href="#craft" data-i18n="nav.craft"></a>
       <a href="#living" data-i18n="nav.living"></a>
+      <a href="#kukljica" data-i18n="nav.kk"></a>
+      <a href="#life" data-i18n="nav.life"></a>
+      <a href="#yama" data-i18n="nav.yama"></a>
       <a href="#future" data-i18n="nav.future"></a>
       <a href="#who" data-i18n="nav.who"></a>
       <a href="#join" data-i18n="nav.join"></a>
@@ -660,6 +665,42 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
   </div>
 </div></section>
 
+<section id="kukljica"><div class="wrap"><div class="slab"></div>
+  <div class="kicker" data-i18n="kk.kicker"></div>
+  <h2 data-i18n="kk.h"></h2>
+  <p data-i18n="kk.p1"></p>
+  <p data-i18n="kk.p2"></p>
+  <div class="inf" id="kktime"></div>
+  <h3 style="margin-top:54px" data-i18n="kk.feast.h"></h3>
+  <p data-i18n="kk.feast.p1"></p>
+  <p data-i18n="kk.feast.p2"></p>
+  <div class="gal photos" id="kkphotos"></div>
+  <div class="note" data-i18n="kk.note"></div>
+  <ul class="plain" id="kklinks" style="margin-top:22px"></ul>
+</div></section>
+
+<section id="life"><div class="wrap"><div class="slab"></div>
+  <div class="kicker" data-i18n="lf.kicker"></div>
+  <h2 data-i18n="lf.h"></h2>
+  <p data-i18n="lf.p1"></p>
+  <p data-i18n="lf.p2"></p>
+  <p data-i18n="lf.p3"></p>
+  <p data-i18n="lf.p4"></p>
+  <div class="gal future" id="lifepics"></div>
+  <div class="note" data-i18n="lf.note"></div>
+</div></section>
+
+<section id="yama"><div class="wrap"><div class="slab"></div>
+  <div class="kicker" data-i18n="ym.kicker"></div>
+  <h2 data-i18n="ym.h"></h2>
+  <p data-i18n="ym.p"></p>
+  <h3 style="margin-top:40px" data-i18n="ym.yh"></h3>
+  <div class="cards" id="yamacards"></div>
+  <h3 style="margin-top:44px" data-i18n="ym.nh"></h3>
+  <div class="cards" id="niyamacards"></div>
+  <div class="note" data-i18n="ym.note"></div>
+</div></section>
+
 <section id="who"><div class="wrap"><div class="slab"></div>
   <div class="kicker" data-i18n="who.kicker"></div>
   <h2 data-i18n="who.h"></h2>
@@ -850,6 +891,30 @@ en:{
 "pl.calh":"The staple year on Ugljan",
 "pl.src":"Nutrient values per 100 g dry are from USDA FoodData Central, rounded: white rice 365 kcal and 7.1 g protein, red lentil 352 and 24.6, chickpea 378 and 20.5, olive oil 884; mixed vegetables are taken as 30 kcal and 1.5 g protein. Yields are typical rainfed Mediterranean figures, not measurements from this parcel, and will be replaced by our own after the first harvest. Climate values are rounded long-term figures for Zadar, the nearest long record. Marko's own weight and activity are not in the calculation, so the plate is set at a typical 2,200 kcal and scales in a straight line. Method from Pelman, Nachtomy and Carmel, 2024.",
 "nav.land":"The land","nav.history":"History","nav.method":"Method","nav.calendar":"Calendar",
+"nav.kk":"Kukljica","nav.life":"Our way","nav.yama":"Yama and Niyama",
+"kk.kicker":"Kukljica","kk.h":"The old village beside us",
+"kk.p1":"Kukljica lies on the south-east tip of the island of Ugljan, on the Ždrelac strait that looks across to Pašman. It is an old place. Its name is written down in a document of 1106, and its parish is recorded in 1405.",
+"kk.p2":"The old village is a cluster of stone courtyards, each named after a family: Bačin dvor, Benin, Jojin, Lisičin, Lonin, Martinov dvor. The slopes around it were built into terraces of dry-stone walls, laid without mortar, for olive, fig and vine. A master mason of the village, Matija Senestrin, rebuilt the parish church of St Paul in 1666, and an inscription in Glagolitic script on the church tells of it.",
+"kk.t1":"1106","kk.t1p":"The name Kukljica is first written down, in a document of 30 April.",
+"kk.t2":"1405","kk.t2p":"The parish of Kukljica is recorded.",
+"kk.t3":"1514","kk.t3p":"The votive church of Our Lady of the Snows, in the cove of Ždrelac, is first recorded.",
+"kk.t4":"1666","kk.t4p":"The parish church is rebuilt by a Kukljica master mason; a village brotherhood is named in the inscription.",
+"kk.feast.h":"Gospa od Sniga, Our Lady of the Snows",
+"kk.feast.p1":"Every year on 5 August Kukljica keeps its great feast. The story goes that on that day it snowed, and a picture of Mary came floating to the shore in the cove of Ždrelac, where the little votive church stands now. It is a legend, and a lovely one.",
+"kk.feast.p2":"As people remember it, it is the biggest day of the year: boats hung with flags carry the faithful across the water, the statue is carried by girls in white, people sing on the way to the harbour, and the procession walks up to the parish church. There is a shared lunch, a gift for the poor, a fair, and a regatta of the old boats. What we share with the old village is the land itself: the dry-stone walls, the olive and the fig, and the sea in the west. Our own way of living is described below.",
+"kk.note":"These photographs come from Wikimedia Commons and are shown under the open licences named below each. For more pictures of the village and its feast, see the official pages:",
+"lf.kicker":"Our way of life","lf.h":"An artistic and spiritual tribe",
+"lf.p1":"In our village we live as vegetarians. Nothing with eyes is killed for the table, and nothing is fished. Everything that has a soul, that has eyes, we let live.",
+"lf.p2":"We do not drink wine. The vine gives shade and green grapes, and the table holds water, tea, juice and figs. Our rhythm is mostly monastic: early rising, work with the hands, a shared meal, quiet evenings. We have gongs, drumming and dancing. They are our joy and our prayer. We are, in short, an artistic and spiritual tribe.",
+"lf.p3":"We live happily out of what the land gives: grain, beans, olive oil, fruit, nuts, vegetables and herbs. Here, figs, almonds and olive oil could carry a day. This is how we eat here, not advice for your body.",
+"lf.p4":"Animals, where they are around, are partners of the land and never food: bees among the blossoms, wild neighbours such as lizards, swallows and owls, and perhaps a donkey or chickens helping the soil. We describe how we live. We do not rank anyone.",
+"lf.note":"The three pictures are AI-made visualizations of the planned place, not photographs.",
+"lf.c1":"Gongs at the top of the land","lf.c2":"Dancing, at the fire circle on the headland","lf.c3":"The round garden, where we listen",
+"ym.kicker":"Yama and Niyama","ym.h":"Ten ways of living",
+"ym.p":"The teaching of the village is Yama and Niyama, the first two limbs of yoga in Patanjali's Yoga Sutras: five yamas, how we meet the world, and five niyamas, how we meet ourselves. We show them as ways of living, never as commands. It is an invitation, and an easy no is always fine.",
+"ym.yh":"The five Yamas, how we meet the world (sutra II.30)","ym.nh":"The five Niyamas, how we meet ourselves (sutra II.32)",
+"ym.here":"Here",
+"ym.note":"Source: Patanjali, Yoga Sutras, book II, sutras 29 to 45; the numbering follows the standard editions (Bryant, Satchidananda, Vivekananda). The wording on these cards is our own plain paraphrase, and the lines marked Here describe village life, not the sutra.",
 "nav.future":"Future","nav.craft":"Stone and craft","nav.living":"Living here","nav.who":"Who","nav.join":"Join",
 
 "hero.eyebrow":"Croatia · Island of Ugljan · Kukljica · Bačina uvala",
@@ -1055,6 +1120,30 @@ hr:{
 "pl.calh":"Godina osnovnih kultura na Ugljanu",
 "pl.src":"Hranjive vrijednosti na 100 g suhe tvari su iz baze USDA FoodData Central, zaokružene: bijela riža 365 kcal i 7,1 g bjelančevina, crvena leća 352 i 24,6, slanutak 378 i 20,5, maslinovo ulje 884; miješano povrće uzeto je kao 30 kcal i 1,5 g bjelančevina. Prinosi su uobičajene brojke za mediteranski uzgoj na kiši, a ne mjerenja s ove čestice, i zamijenit će ih naše vlastite nakon prve žetve. Klimatske vrijednosti su zaokruženi dugogodišnji podaci za Zadar, najbliži dugi niz mjerenja. Markova vlastita težina i aktivnost nisu u izračunu, pa je tanjur postavljen na uobičajenih 2.200 kcal i mijenja se razmjerno. Metoda prema Pelman, Nachtomy i Carmel, 2024.",
 "nav.land":"Zemlja","nav.history":"Povijest","nav.method":"Metoda","nav.calendar":"Kalendar",
+"nav.kk":"Kukljica","nav.life":"Naš način","nav.yama":"Yama i Niyama",
+"kk.kicker":"Kukljica","kk.h":"Staro selo uz nas",
+"kk.p1":"Kukljica leži na jugoistočnom vrhu otoka Ugljana, na tjesnacu Ždrelac koji gleda prema Pašmanu. Staro je mjesto. Ime joj je zapisano u ispravi iz 1106., a župa se spominje 1405.",
+"kk.p2":"Staro selo je skup kamenih dvora, svaki nazvan po obitelji: Bačin dvor, Benin, Jojin, Lisičin, Lonin, Martinov dvor. Obronci oko njega izgrađeni su u terase od suhozida, slagane bez morta, za maslinu, smokvu i lozu. Seoski majstor klesar Matija Senestrin obnovio je 1666. župnu crkvu sv. Pavla, o čemu govori natpis glagoljicom na crkvi.",
+"kk.t1":"1106","kk.t1p":"Ime Kukljica prvi put je zapisano, u ispravi od 30. travnja.",
+"kk.t2":"1405","kk.t2p":"Spominje se župa Kukljica.",
+"kk.t3":"1514","kk.t3p":"Prvi put se bilježi zavjetna crkva Gospe od Sniga u uvali Ždrelac.",
+"kk.t4":"1666","kk.t4p":"Župnu crkvu obnavlja kukljički majstor klesar; u natpisu se spominje seosko bratovštinsko društvo.",
+"kk.feast.h":"Gospa od Sniga",
+"kk.feast.p1":"Svake godine 5. kolovoza Kukljica slavi svoj veliki blagdan. Priča kaže da je toga dana pao snijeg i da je do obale u uvali Ždrelac doplutala slika Marije, tamo gdje danas stoji zavjetna crkvica. To je legenda, i to lijepa.",
+"kk.feast.p2":"Kako se ljudi sjećaju, to je najveći dan u godini: barke okićene zastavama prevoze vjernike preko mora, kip nose djevojke u bijelom, ljudi pjevaju na putu prema luci, a procesija se uspinje do župne crkve. Slijedi zajednički ručak, dar siromasima, sajam i regata starih barki. Ono što dijelimo sa starim selom je sama zemlja: suhozidi, maslina i smokva te more na zapadu. Naš vlastiti način življenja opisan je dolje.",
+"kk.note":"Ove fotografije dolaze s Wikimedia Commonsa i prikazane su pod otvorenim licencama navedenim ispod svake. Više slika sela i blagdana potražite na službenim stranicama:",
+"lf.kicker":"Naš način života","lf.h":"Umjetničko i duhovno pleme",
+"lf.p1":"U našem selu živimo kao vegetarijanci. Ništa što ima oči ne ubija se za stol i ništa se ne lovi. Sve što ima dušu, što ima oči, puštamo da živi.",
+"lf.p2":"Ne pijemo vino. Loza daje hlad i zeleno grožđe, a na stolu su voda, čaj, sok i smokve. Naš je ritam uglavnom monaški: rano ustajanje, rad rukama, zajednički obrok, mirne večeri. Imamo gongove, bubnjanje i ples. To su naša radost i naša molitva. Ukratko, umjetničko smo i duhovno pleme.",
+"lf.p3":"Živimo sretno od onoga što nam zemlja daje: žito, grah, maslinovo ulje, voće, orašasti plodovi, povrće i bilje. Ovdje bi smokve, bademi i maslinovo ulje mogli nositi jedan dan. Ovako jedemo mi ovdje, to nije savjet za vaše tijelo.",
+"lf.p4":"Životinje, kad su tu, partneri su zemlje, nikad hrana: pčele među cvjetovima, divlji susjedi poput guštera, lasta i sova, a možda magarac ili kokoši koji pomažu tlu. Opisujemo kako mi živimo. Nikoga ne rangiramo.",
+"lf.note":"Tri slike su vizualizacije planiranog mjesta napravljene umjetnom inteligencijom, a ne fotografije.",
+"lf.c1":"Gongovi na vrhu zemlje","lf.c2":"Ples, u krugu vatre na rtu","lf.c3":"Okrugli vrt, gdje slušamo",
+"ym.kicker":"Yama i Niyama","ym.h":"Deset načina življenja",
+"ym.p":"Poduka sela je Yama i Niyama, prva dva uda yoge u Patanjalijevim Yoga sutrama: pet yama, kako susrećemo svijet, i pet niyama, kako susrećemo sebe. Prikazujemo ih kao načine življenja, nikad kao naredbe. To je poziv, a ljubazno ne uvijek je u redu.",
+"ym.yh":"Pet yama, kako susrećemo svijet (sutra II.30)","ym.nh":"Pet niyama, kako susrećemo sebe (sutra II.32)",
+"ym.here":"Ovdje",
+"ym.note":"Izvor: Patanjali, Yoga sutre, druga knjiga, sutre 29 do 45; brojevi slijede standardna izdanja (Bryant, Satchidananda, Vivekananda). Tekst na karticama naš je jednostavan prijevod u slobodnoj formi, a retci označeni Ovdje opisuju život sela, ne sutru.",
 "nav.future":"Budućnost","nav.craft":"Kamen i zanat","nav.living":"Život ovdje","nav.who":"Tko","nav.join":"Pridruži se",
 
 "hero.eyebrow":"Hrvatska · Otok Ugljan · Kukljica · Bačina uvala",
@@ -1516,6 +1605,47 @@ function buildFuture(){
     return `<figure><a href="img/future/${f[0]}.jpg" target="_blank" rel="noopener"><img src="img/future/${f[0]}.jpg" alt="${n}" loading="lazy"></a><figcaption>${n}</figcaption></figure>`}).join('');
 }
 
+const KKPHOTOS=[ /* file, EN caption, HR caption, author, licence, licence URL, Commons page */
+ ["feast","The procession of Our Lady of the Snows, Kukljica, 5 August 2014","Procesija Gospe od Sniga, Kukljica, 5. kolovoza 2014.","Tihomir Gržinčić (Tihomir06)","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/","https://commons.wikimedia.org/wiki/File:Fe%C5%A1ta_Gospe_od_Sniga,_Kukljica,_otok_Ugljan.jpg"],
+ ["church-1","The church of Our Lady of the Snows, Ždrelac, September 2014","Crkva Gospe od Sniga, Ždrelac, rujan 2014.","Tihomir06","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/","https://commons.wikimedia.org/wiki/File:DSC_0181_crkva_Gospe_od_Sniga.jpg"],
+ ["church-2","The same church on a still day, September 2014","Ista crkva u tihi dan, rujan 2014.","Tihomir06","CC BY-SA 4.0","https://creativecommons.org/licenses/by-sa/4.0/","https://commons.wikimedia.org/wiki/File:DSC_0205_crkva_Gospe_od_Sniga.jpg"],
+ ["bell-tower","The bell tower of Kukljica, July 2005","Zvonik u Kukljici, srpanj 2005.","Spacekid","CC0 (public domain)","https://creativecommons.org/publicdomain/zero/1.0/","https://commons.wikimedia.org/wiki/File:Zvonik_crkve_u_Kukljici.jpg"],
+ ["village-2010","Kukljica, July 2010","Kukljica, srpanj 2010.","štefan","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/","https://commons.wikimedia.org/wiki/File:Kukljica_-_panoramio.jpg"],
+];
+const KKLINKS=[
+ ["Općina Kukljica (municipality)","Općina Kukljica","https://opcina-kukljica.hr/"],
+ ["Turistička zajednica Kukljica (tourist board), kukljica.hr; its certificate has expired, so a browser may warn","Turistička zajednica Kukljica, kukljica.hr; certifikat im je istekao pa preglednik može upozoriti","https://kukljica.hr/"],
+ ["Kukljica on Wikipedia","Kukljica na Wikipediji","https://hr.wikipedia.org/wiki/Kukljica"],
+ ["More open photographs on Wikimedia Commons","Još slobodnih fotografija na Wikimedia Commonsu","https://commons.wikimedia.org/wiki/Category:Kukljica"],
+];
+const LIFEPICS=[["temple","lf.c1"],["fire","lf.c2"],["garden","lf.c3"]];
+/* [Sanskrit, plain meaning EN, HR, sutra, here EN, here HR] */
+const YAMAS=[
+ ["Ahimsa","Non-harming","Nenanošenje štete","II.30, II.35","Nothing with eyes is killed. A lizard on the sill is lifted to the wall, a wasp is let out of the window.","Ništa što ima oči se ne ubija. Gušter na prozoru podiže se na zid, osa se pusti kroz prozor."],
+ ["Satya","Truthfulness","Istinitost","II.30, II.36","In the circle of twelve stones one says plainly what is so, and says it kindly. A bell has one note and does not lie.","U krugu dvanaest kamenova kaže se jasno što jest, i kaže se ljubazno. Zvono ima jedan ton i ne laže."],
+ ["Asteya","Not stealing","Ne uzimati tuđe","II.30, II.37","Figs are picked ripe and the rest is left on the tree. One takes what the table has laid.","Smokve se beru zrele, a ostale ostaju na stablu. Uzima se ono što je stol postavio."],
+ ["Brahmacharya","Measure of one's energy","Mjera vlastite energije","II.30, II.38","The lamps go out early. The evening is for gongs, then quiet.","Svjetiljke se gase rano. Večer je za gongove, a potom tišina."],
+ ["Aparigraha","Not grasping","Ne grabiti","II.30, II.39","The tools hang on one wall and belong to whoever is working.","Alat visi na jednom zidu i pripada onome tko radi."],
+];
+const NIYAMAS=[
+ ["Shaucha","Purity, cleanliness","Čistoća","II.32, II.40-41","A basin of rain water, hands washed before the table, the path swept with an olive-twig broom.","Bazen kišnice, ruke oprane prije stola, staza pometena metlom od maslinovih grančica."],
+ ["Santosha","Contentment","Zadovoljstvo","II.32, II.42","The long table, a bowl of figs and almonds, and nobody asking for another course.","Dugi stol, zdjela smokava i badema, i nitko ne traži još jedan slijed."],
+ ["Tapas","Steady discipline","Postojana disciplina","II.32, II.43","The same climb each morning, water carried up the fire path.","Isti uspon svako jutro, voda nošena uz vatrobranu stazu."],
+ ["Svadhyaya","Self-study","Proučavanje sebe","II.32, II.44","The stone amphitheatre, a slate, a lantern and a question.","Kameni amfiteatar, ploča, svjetiljka i pitanje."],
+ ["Ishvara pranidhana","Surrender to the highest","Predanost najvišem","II.32, II.45","The bell rung at the temple door at last light, then silence.","Zvono zazvoni na vratima hrama u posljednjem svjetlu, a potom tišina."],
+];
+function buildHistoryLife(){
+  document.getElementById('kktime').innerHTML=[1,2,3,4].map(i=>`<div><h4>${T[lang]['kk.t'+i]}</h4><p>${T[lang]['kk.t'+i+'p']}</p></div>`).join('');
+  document.getElementById('kkphotos').innerHTML=KKPHOTOS.map(p=>{const c=L(p[1],p[2]);
+    return `<figure><a href="img/kukljica/${p[0]}.jpg" target="_blank" rel="noopener"><img src="img/kukljica/${p[0]}.jpg" alt="${c}" loading="lazy"></a><figcaption>${c}. ${L('Photo','Foto')}: ${p[3]}, <a href="${p[5]}" target="_blank" rel="noopener license">${p[4]}</a>, <a href="${p[6]}" target="_blank" rel="noopener">Wikimedia Commons</a>${L(' (resized)',' (smanjeno)')}.</figcaption></figure>`}).join('');
+  document.getElementById('kklinks').innerHTML=KKLINKS.map(k=>`<li><a href="${k[2]}" target="_blank" rel="noopener">${L(k[0],k[1])}</a></li>`).join('');
+  document.getElementById('lifepics').innerHTML=LIFEPICS.map(p=>{const c=T[lang][p[1]];
+    return `<figure><img src="img/future/${p[0]}.jpg" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`}).join('');
+  const card=y=>`<div class="card"><div class="tag">${y[0]}</div><p><b>${L(y[1],y[2])}</b></p><p>${T[lang]['ym.here']}: ${L(y[4],y[5])}</p><div class="out">Yoga Sutras ${y[3]}</div></div>`;
+  document.getElementById('yamacards').innerHTML=YAMAS.map(card).join('');
+  document.getElementById('niyamacards').innerHTML=NIYAMAS.map(card).join('');
+}
+
 function apply(){
   document.documentElement.lang = lang;
   document.documentElement.dataset.mode = mode==='day'?'day':'night';
@@ -1525,7 +1655,7 @@ function apply(){
     const v=T[lang][el.dataset.i18n]; if(v!==undefined) el.textContent=v;});
   document.getElementById('langbtn').innerHTML = lang==='hr' ? '<b>HR</b> / EN' : 'HR / <b>EN</b>';
   document.getElementById('modebtn').textContent = mode==='day' ? 'NIGHT' : 'DAY';
-  build(); buildFuture(); paint();
+  build(); buildFuture(); buildHistoryLife(); paint();
 }
 
 document.getElementById('langbtn').addEventListener('click',()=>{
