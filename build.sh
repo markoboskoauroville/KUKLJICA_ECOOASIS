@@ -5,6 +5,7 @@ cp index.html dist/
 cp -r img dist/
 cp -r tri dist/
 cp -r mantra dist/
+cp -r community dist/
 cp _headers dist/
 touch dist/.nojekyll
 [ -f dist/index.html ] || { echo "FATAL: index.html missing from dist"; exit 1; }
