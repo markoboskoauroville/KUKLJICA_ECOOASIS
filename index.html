@@ -771,6 +771,8 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
   <div class="kicker" data-i18n="gal.kicker"></div>
   <h2 data-i18n="gal.h"></h2>
   <figure class="pano"><img src="img/panorama-2025-12-17.jpg" alt="Panorama over green Mediterranean shrubland to the sea and small islands under an overcast sky" loading="lazy" width="2400" height="1025"><figcaption data-i18n="gal.c1"></figcaption></figure>
+  <h3 style="margin-top:54px" data-i18n="gal.kk"></h3>
+  <div class="gal photos" id="galphotos"></div>
   <!-- gallery:end -->
 </div></section>
 
@@ -793,7 +795,7 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
 const T = {
 en:{
 "fut.kicker":"Visualization of the future","fut.h":"The finished place, walked from the sea up","fut.p":"One walk through the places as they could stand when the work is done: the whole place seen from the bay, the gate on the shore, the food terraces, the fire circle on the headland, the bunje, the crafts yard, the five elements garden, the twelve stones, the drum terrace, the amphitheatre and, last, the sound temple on the hill Čelinjak. Tap a picture to open it larger.","fut.note":"These are AI-made visualizations of the planned place, not photographs. The real land is in the gallery below.",
-"gal.kicker":"Photo gallery","gal.h":"Views of the land","gal.c1":"Over the macchia to the sea and the small islands, an overcast December noon (17 December 2025).",
+"gal.kicker":"Photo gallery","gal.kk":"Kukljica, the village","gal.h":"Views of the land","gal.c1":"Over the macchia to the sea and the small islands, an overcast December noon (17 December 2025).",
 "credit.kacan":"Aerial photographs by Boris Kačan · boriskacan.com · used with permission",
 "land.cap2":"The headland and the tombolo that joins it to the rest of the land. The pale line is the beach path.",
 "hist.cap":"Aleppo pine canopy on the parcel. Dense, even and almost unbroken, with the old terrace lines still readable beneath it.",
@@ -1022,7 +1024,7 @@ en:{
 },
 hr:{
 "fut.kicker":"Vizualizacija budućnosti","fut.h":"Gotovo mjesto, šetnja od mora prema gore","fut.p":"Jedna šetnja kroz mjesta kakva bi mogla stajati kad posao bude gotov: cijelo mjesto iz uvale, vrata na obali, terase za hranu, krug vatre na rtu, bunje, zanatsko dvorište, vrt pet elemenata, dvanaest kamenova, terasa bubnjeva, amfiteatar i, na kraju, hram zvuka na brdu Čelinjak. Dodirnite sliku da je otvorite veću.","fut.note":"Ovo su vizualizacije napravljene umjetnom inteligencijom, prikaz planiranog mjesta, a ne fotografije. Prava zemlja je u galeriji ispod.",
-"gal.kicker":"Fotogalerija","gal.h":"Pogledi na posjed","gal.c1":"Preko makije prema moru i otočićima, oblačno prosinačko podne (17. prosinca 2025.).",
+"gal.kicker":"Fotogalerija","gal.kk":"Kukljica, mjesto","gal.h":"Pogledi na posjed","gal.c1":"Preko makije prema moru i otočićima, oblačno prosinačko podne (17. prosinca 2025.).",
 "credit.kacan":"Zračne fotografije Boris Kačan · boriskacan.com · objavljeno uz dopuštenje",
 "land.cap2":"Rt i prevlaka koja ga spaja s ostatkom zemlje. Svijetla crta je put po žalu.",
 "hist.cap":"Sklop alepskog bora na čestici. Gust, ujednačen i gotovo neprekinut, a ispod njega se još čitaju stare linije terasa.",
@@ -1614,6 +1616,9 @@ const KKPHOTOS=[ /* file, EN caption, HR caption, author, licence, licence URL, 
  ["bell-tower","The bell tower of Kukljica, July 2005","Zvonik u Kukljici, srpanj 2005.","Spacekid","CC0 (public domain)","https://creativecommons.org/publicdomain/zero/1.0/","https://commons.wikimedia.org/wiki/File:Zvonik_crkve_u_Kukljici.jpg"],
  ["village-2010","Kukljica, July 2010","Kukljica, srpanj 2010.","štefan","CC BY 3.0","https://creativecommons.org/licenses/by/3.0/","https://commons.wikimedia.org/wiki/File:Kukljica_-_panoramio.jpg"],
 ];
+const KKOWN=[ /* file, EN caption, HR caption, author: the family's own photographs */
+ ["marinko-harbour","Kukljica, the harbour and the village","Kukljica, luka i mjesto","Marinko Boško"],
+];
 const KKLINKS=[
  ["Općina Kukljica (municipality)","Općina Kukljica","https://opcina-kukljica.hr/"],
  ["Turistička zajednica Kukljica (tourist board), kukljica.hr; its certificate has expired, so a browser may warn","Turistička zajednica Kukljica, kukljica.hr; certifikat im je istekao pa preglednik može upozoriti","https://kukljica.hr/"],
@@ -1638,6 +1643,8 @@ const NIYAMAS=[
 ];
 function buildHistoryLife(){
   document.getElementById('kktime').innerHTML=[1,2,3,4].map(i=>`<div><h4>${T[lang]['kk.t'+i]}</h4><p>${T[lang]['kk.t'+i+'p']}</p></div>`).join('');
+  document.getElementById('galphotos').innerHTML=KKOWN.map(p=>{const c=L(p[1],p[2]);
+    return `<figure><a href="img/gallery/${p[0]}.jpg" target="_blank" rel="noopener"><img src="img/gallery/${p[0]}-s.jpg" alt="${c}" loading="lazy"></a><figcaption>${c}. ${L('Photo','Foto')}: ${p[3]}.</figcaption></figure>`}).join('');
   document.getElementById('kkphotos').innerHTML=KKPHOTOS.map(p=>{const c=L(p[1],p[2]);
     return `<figure><a href="img/kukljica/${p[0]}.jpg" target="_blank" rel="noopener"><img src="img/kukljica/${p[0]}.jpg" alt="${c}" loading="lazy"></a><figcaption>${c.replace(/\.$/,'')}. ${L('Photo','Foto')}: ${p[3]}, <a href="${p[5]}" target="_blank" rel="noopener license">${p[4]}</a>, <a href="${p[6]}" target="_blank" rel="noopener">Wikimedia Commons</a>${L(' (resized)',' (smanjeno)')}.</figcaption></figure>`}).join('');
   document.getElementById('kklinks').innerHTML=KKLINKS.map(k=>`<div><a href="${k[2]}" target="_blank" rel="noopener">${L(k[0],k[1])}</a></div>`).join('');
