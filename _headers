@@ -3,3 +3,8 @@
 /mantra/*
   X-Robots-Tag: noindex, nofollow, noarchive
   Referrer-Policy: no-referrer
+/model3d/*.glb
+  Content-Type: model/gltf-binary
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+/model3d/three/*
+  Cache-Control: public, max-age=604800

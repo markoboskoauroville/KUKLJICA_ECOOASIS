@@ -217,6 +217,35 @@ ol.steps li b{display:block;font-family:var(--mono);font-size:10px;letter-spacin
 footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.05em;line-height:1.9}
 .ver{position:fixed;right:10px;bottom:8px;font-family:var(--mono);font-size:9.5px;color:var(--muted);opacity:.55;z-index:60}
 .note{overflow-wrap:anywhere;font-family:var(--mono);font-size:11px;color:var(--muted);border:1px solid var(--line);padding:14px 16px;margin-top:26px;line-height:1.7;max-width:70ch}
+/* 3D model of the land (#model3d, model3d/player.js) */
+.m3d{position:relative;margin:34px 0 0;aspect-ratio:16/10;max-height:78vh;min-height:320px;background:#1b2530;border:1px solid var(--line);overflow:hidden;border-radius:2px}
+@media(max-width:620px){.m3d{aspect-ratio:4/5}}
+.m3dstage{position:absolute;inset:0}
+.m3dstage canvas{display:block;width:100%;height:100%;touch-action:none}
+.m3d:not(.live) .m3dstage canvas{touch-action:auto;pointer-events:none}
+.m3dposter{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s}
+.m3d.ready .m3dposter{opacity:0;pointer-events:none}
+.m3dveil{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(13,17,23,.28)}
+.m3dveil .btn{background:rgba(13,17,23,.72);color:#e6edf3;border-color:#e6edf3;cursor:pointer}
+.m3dveil .btn:hover{background:var(--olive);border-color:var(--olive);color:#0d1117}
+.m3dhint{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;color:#e6edf3;background:rgba(13,17,23,.6);padding:6px 10px;border-radius:2px;text-align:center;max-width:90%}
+.m3dload{position:absolute;left:14px;right:14px;bottom:14px;display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#e6edf3;pointer-events:none}
+.m3dload .bar{flex:1;height:3px;background:rgba(230,237,243,.25)}
+.m3dload .bar i{display:block;height:100%;width:0;background:var(--olive);transition:width .2s}
+.m3dtools{position:absolute;top:10px;right:10px;left:54px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.m3dtools button{font-family:var(--mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;background:rgba(13,17,23,.72);color:#e6edf3;border:1px solid rgba(230,237,243,.35);padding:7px 10px;cursor:pointer;border-radius:2px}
+.m3dtools button:hover{border-color:#e6edf3}
+.m3dtools button[aria-pressed="true"]{border-color:#ff7a2a;color:#ffb27a}
+.m3dnorth{position:absolute;top:10px;left:10px;width:34px;height:34px;border-radius:50%;background:rgba(13,17,23,.72);border:1px solid rgba(230,237,243,.35);display:flex;align-items:center;justify-content:center;pointer-events:none}
+.m3dnorth span{font-family:var(--mono);font-size:10px;color:#e6edf3;transform:translateY(-1px)}
+.m3dnorth:before{content:"";position:absolute;top:2px;left:50%;margin-left:-4px;border:4px solid transparent;border-bottom:6px solid #ff7a2a;border-top:0}
+.m3dattr{position:absolute;right:8px;bottom:6px;font-family:var(--mono);font-size:9px;letter-spacing:.04em;color:rgba(230,237,243,.85);text-shadow:0 0 3px #000;pointer-events:none}
+.m3d.live .m3dload{bottom:24px}
+.m3dmsg{position:absolute;inset:auto 14px 14px 14px;font-family:var(--mono);font-size:11px;color:#e6edf3;background:rgba(13,17,23,.75);padding:10px}
+.m3d.fs,.m3d:fullscreen{position:fixed;inset:0;z-index:200;max-height:none;aspect-ratio:auto;margin:0;border:0;width:100vw;height:100vh;height:100dvh}
+.m3d:-webkit-full-screen{width:100%;height:100%;max-height:none}
+body.m3dlock{overflow:hidden}
+.m3d [hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -226,6 +255,7 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
     <a href="#top" class="mark"><img src="img/mark.svg" alt="" width="26" height="26">KUKLJICA <b>ECOOASIS</b></a>
     <div class="navlinks">
       <a href="#land" data-i18n="nav.land"></a>
+      <a href="#model3d" data-i18n="nav.m3d"></a>
       <a href="#history" data-i18n="nav.history"></a>
       <a href="#trees" data-i18n="nav.trees"></a>
       <a href="#method" data-i18n="nav.method"></a>
@@ -299,6 +329,30 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
       </figure>
     </div>
   </div>
+</div></section>
+
+<section id="model3d"><div class="wrap"><div class="slab"></div>
+  <div class="kicker" data-i18n="m3d.kicker"></div>
+  <h2 data-i18n="m3d.h"></h2>
+  <p data-i18n="m3d.p"></p>
+  <div class="m3d" id="m3d">
+    <img class="m3dposter" src="img/model3d-poster.jpg" alt="" loading="lazy" width="1600" height="913">
+    <div class="m3dstage"></div>
+    <div class="m3dnorth" aria-hidden="true"><span>N</span></div>
+    <div class="m3dveil">
+      <button class="btn solid" id="m3dopen" data-i18n="m3d.open"></button>
+      <div class="m3dhint" data-i18n="m3d.hint"></div>
+    </div>
+    <div class="m3dtools" hidden>
+      <button id="m3doutline" aria-pressed="true" data-i18n="m3d.outline"></button>
+      <button id="m3dreset" data-i18n="m3d.reset"></button>
+      <button id="m3dfull" data-i18n="m3d.full"></button>
+    </div>
+    <div class="m3dload" hidden><span data-i18n="m3d.loading"></span><div class="bar"><i></i></div></div>
+    <div class="m3dmsg" hidden data-i18n="m3d.nogl"></div>
+    <div class="m3dattr">DGU · EU-DEM Copernicus</div>
+  </div>
+  <div class="note" data-i18n="m3d.cap"></div>
 </div></section>
 
 <section id="history"><div class="wrap"><div class="slab"></div>
@@ -794,6 +848,7 @@ footer{padding:56px 0 40px;font-family:var(--mono);font-size:11px;color:var(--mu
 /* ============================ i18n ============================ */
 const T = {
 en:{
+"nav.m3d":"3D model","m3d.kicker":"3D model of the land","m3d.h":"The land as it is today, in three dimensions","m3d.p":"A true-scale model of the 7,02 hectares and the coast around them, to turn and look at from every side, the way Google Earth shows a place. Nothing planned is in it: no buildings and no paths that are not there today. The orange line is the 7,02 ha outline.","m3d.open":"Open 3D model","m3d.hint":"Drag to turn · scroll or pinch to zoom · right-drag or two fingers to move","m3d.outline":"Outline","m3d.reset":"Reset view","m3d.full":"Fullscreen","m3d.loading":"Loading the model","m3d.nogl":"This browser cannot show 3D (WebGL is switched off).","m3d.cap":"What it is: the ground from the DGU elevation model (a 20 m grid) with the DGU orthophoto 2021/22 (0,5 m per pixel) laid over it, at true scale and with heights not exaggerated. The land is shown as it is today, with nothing added. Further out, the DGU orthophoto at 2 m per pixel lies on EU-DEM heights, and the far hills and islands are EU-DEM in a plain colour. Small things such as dry-stone walls, terraces and single trees are flat here, because a 20 m grid does not hold them. The GEOPORTAL mark is part of the photo as DGU serves it. Sources: DGU (geoportal.dgu.hr, Open Licence of the Republic of Croatia), EU-DEM v1.1 Copernicus.",
 "fut.kicker":"Visualization of the future","fut.h":"The finished place, walked from the sea up","fut.p":"One walk through the places as they could stand when the work is done: the whole place seen from the bay, the gate on the shore, the food terraces, the fire circle on the headland, the bunje, the crafts yard, the five elements garden, the twelve stones, the drum terrace, the amphitheatre and, last, the sound temple on the hill Čelinjak. Tap a picture to open it larger.","fut.note":"These are AI-made visualizations of the planned place, not photographs. The real land is in the gallery below.",
 "gal.kicker":"Photo gallery","gal.kk":"Kukljica, the village","gal.h":"Views of the land","gal.c1":"Over the macchia to the sea and the small islands, an overcast December noon (17 December 2025).",
 "credit.kacan":"Aerial photographs by Boris Kačan · boriskacan.com · used with permission",
@@ -1023,6 +1078,7 @@ en:{
 "foot.sources":"Sources: boriskacan.com · sadhanaforest.org · dragodid.org · suhozid.hr · geaviva.net · auroville.org"
 },
 hr:{
+"nav.m3d":"3D model","m3d.kicker":"3D model zemlje","m3d.h":"Zemlja kakva je danas, u tri dimenzije","m3d.p":"Model u pravom mjerilu, 7,02 hektara i obala oko njih, koji se može okretati i gledati sa svih strana, kao što Google Earth pokazuje mjesto. U njemu nema ničeg planiranog: nema zgrada ni staza kojih danas nema. Narančasta linija je obris 7,02 ha.","m3d.open":"Otvori 3D model","m3d.hint":"Povuci za okretanje · kotačić ili dva prsta za zum · desna tipka ili dva prsta za pomak","m3d.outline":"Obris","m3d.reset":"Početni pogled","m3d.full":"Cijeli zaslon","m3d.loading":"Učitavam model","m3d.nogl":"Ovaj preglednik ne može prikazati 3D (WebGL je isključen).","m3d.cap":"Što je ovo: teren iz DGU digitalnog modela visina (mreža od 20 m) s DGU digitalnom ortofotokartom 2021./22. (0,5 m po pikselu) položenom preko njega, u pravom mjerilu i bez pretjerivanja visina. Zemlja je prikazana kakva je danas, ništa nije dodano. Dalje od nje DGU ortofoto od 2 m po pikselu leži na visinama EU-DEM-a, a daleka brda i otoci su EU-DEM u jednoj boji. Sitnice poput suhozida, terasa i pojedinačnih stabala ovdje su ravne jer ih mreža od 20 m ne sadrži. Oznaka GEOPORTAL dio je snimke kakvu DGU objavljuje. Izvori: DGU (geoportal.dgu.hr, Otvorena dozvola Republike Hrvatske), EU-DEM v1.1 Copernicus.",
 "fut.kicker":"Vizualizacija budućnosti","fut.h":"Gotovo mjesto, šetnja od mora prema gore","fut.p":"Jedna šetnja kroz mjesta kakva bi mogla stajati kad posao bude gotov: cijelo mjesto iz uvale, vrata na obali, terase za hranu, krug vatre na rtu, bunje, zanatsko dvorište, vrt pet elemenata, dvanaest kamenova, terasa bubnjeva, amfiteatar i, na kraju, hram zvuka na brdu Čelinjak. Dodirnite sliku da je otvorite veću.","fut.note":"Ovo su vizualizacije napravljene umjetnom inteligencijom, prikaz planiranog mjesta, a ne fotografije. Prava zemlja je u galeriji ispod.",
 "gal.kicker":"Fotogalerija","gal.kk":"Kukljica, mjesto","gal.h":"Pogledi na posjed","gal.c1":"Preko makije prema moru i otočićima, oblačno prosinačko podne (17. prosinca 2025.).",
 "credit.kacan":"Zračne fotografije Boris Kačan · boriskacan.com · objavljeno uz dopuštenje",
@@ -1681,5 +1737,7 @@ document.getElementById('modebtn').addEventListener('click',()=>{
 
 ring(); apply();
 </script>
+<script type="importmap">{"imports":{"three":"./model3d/three/three.module.js","three/addons/":"./model3d/three/addons/"}}</script>
+<script type="module" src="model3d/player.js"></script>
 </body>
 </html>
