@@ -687,10 +687,6 @@ body.m3dlock{overflow:hidden}
   <p data-i18n="bun.p4"></p>
 
   <div class="gal">
-    <figure><img src="img/bunja-grove.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c1"></figcaption></figure>
-    <figure><img src="img/bunja-interior.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c2"></figcaption></figure>
-    <figure><img src="img/bunja-roof.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c3"></figcaption></figure>
-    <figure><img src="img/bunja-pair.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c4"></figcaption></figure>
     <figure><img src="img/bunja-build.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c5"></figcaption></figure>
     <figure><img src="img/bunja-wall.jpg" alt="" loading="lazy"><figcaption data-i18n="bun.c6"></figcaption></figure>
   </div>
@@ -1693,19 +1689,7 @@ function paint(){
 /* Visualization of the future: one line per place, in the order of the walk. Picture = img/future/<slug>.jpg
    (made by tools/crop_future.py). Adding a place = one line here + one line in that script. */
 const FUTURE=[
- ["bay","The whole place from the bay: the headland and the hill","Cijelo mjesto iz uvale: rt i brdo"],
- ["gate","Gate on the shore","Vrata na obali"],
- ["food","Food terraces and the long table","Terase za hranu i dugi stol"],
  ["fire","Fire circle on the headland at dusk","Krug vatre na rtu u sumrak"],
- ["village","Bunja village at dusk","Selo bunja u sumrak"],
- ["crafts","Crafts yard","Zanatsko dvorište"],
- ["garden","The five elements garden","Vrt pet elemenata"],
- ["stones","Circle of twelve stones","Krug dvanaest kamenova"],
- ["drum","Drum terrace","Terasa bubnjeva"],
- ["amphi","Amphitheatre at blue hour","Amfiteatar u plavom satu"],
- ["bunja-out","Bunja, outside","Bunja izvana"],
- ["bunja-in","Bunja, inside","Bunja iznutra"],
- ["temple","Sound temple on the summit of Čelinjak","Hram zvuka na vrhu Čelinjaka"],
 ];
 function buildFuture(){
   document.getElementById('futurelist').innerHTML=FUTURE.map(f=>{const n=L(f[1],f[2]);
@@ -1729,7 +1713,7 @@ const KKLINKS=[
  ["Kukljica on Wikipedia","Kukljica na Wikipediji","https://hr.wikipedia.org/wiki/Kukljica"],
  ["More open photographs on Wikimedia Commons","Još slobodnih fotografija na Wikimedia Commonsu","https://commons.wikimedia.org/wiki/Category:Kukljica"],
 ];
-const LIFEPICS=[["temple","lf.c1"],["fire","lf.c2"],["garden","lf.c3"]];
+const LIFEPICS=[["fire","lf.c2"]];
 /* [Sanskrit, plain meaning EN, HR, sutra, here EN, here HR] */
 const YAMAS=[
  ["Ahimsa","Non-harming","Nenanošenje štete","II.30, II.35","Nothing with eyes is killed. A lizard on the sill is lifted to the wall, a wasp is let out of the window.","Ništa što ima oči se ne ubija. Gušter na prozoru podiže se na zid, osa se pusti kroz prozor."],

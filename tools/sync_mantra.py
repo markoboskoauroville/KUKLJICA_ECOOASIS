@@ -52,6 +52,18 @@ def fig(mo):
     href = mo.group(1); key = img_for(href)
     if not key: return mo.group(0)
     return mo.group(0).replace(f'href="{href}"', f'href="i/{key}.jpg"').replace(re.search(r'src="[^"]*"', mo.group(0)).group(0), f'src="p/{key}.jpg"')
+# WRONG BUNJA (Marko, 14.12.2026: "Don't show me the wrong model of the house"): these sheets show trullo
+# cones / square houses, not the real Brač bunja (KUKLJICA_ECOOASIS_PRIVATE/bunja_reference). Never published again;
+# their whole card goes. Remove a name only when its sheet has been remade with the true bunja.
+WRONG_BUNJA = ["S00_ESTABLISHING_BAY_VIEW", "S01_P01_GATE", "S10_L1_FOOD_TERRACES_AND_LONG_TABLE",
+    "S22_L2_BUNJA_VILLAGE_AT_DUSK", "S30_L3_CRAFTS_YARD", "S40_L4_FIVE_ELEMENTS_GARDEN_CENTRE",
+    "S41_L4_CIRCLE_OF_TWELVE_STONES_AND_FIG_REST", "S50_L5_DRUM_TERRACE", "S60_L6_AMPHITHEATRE_BLUE_HOUR",
+    "S70_L7_SOUND_TEMPLE_LAST_LIGHT", "S80_BUNJA_EXTERIOR", "S80a_BUNJA_EXTERIOR_first_take_square",
+    "S81_BUNJA_INTERIOR", "ALL_SPACES_contact"]
+def drop_wrong_card(mo):
+    return "" if any(w in mo.group(0) for w in WRONG_BUNJA) else mo.group(0)
+html = re.sub(r'<article class="card[^"]*"><h3>.*?</article>', drop_wrong_card, html, flags=re.S)
+html = re.sub(r'<figure[^>]*>(?:(?!</figure>).)*?(?:%s)(?:(?!</figure>).)*?</figure>' % "|".join(WRONG_BUNJA), "", html, flags=re.S)
 def drop_missing(mo):   # a picture that was renamed or removed in the reels repo (for example *_v1): its figure goes
     if os.path.exists(f"{SH}/{mo.group(1)}"): return mo.group(0)
     print("dropped missing", mo.group(1)); return ""
