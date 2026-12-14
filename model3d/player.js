@@ -19,7 +19,7 @@ const tools = box.querySelector('.m3dtools');
 const compass = box.querySelector('.m3dnorth');
 const msg = box.querySelector('.m3dmsg');
 
-let renderer, scene, camera, controls, model, started = false, active = false, visible = false, dirty = true;
+let renderer, scene, camera, controls, model, gltf, started = false, active = false, visible = false, dirty = true;
 const ground = [];                       // terrain meshes for the under-ground check
 // sun: 22 September 09:30 CEST at the land, azimuth 119 deg true (+0.88 deg grid convergence), 28 deg up (PROJECT.txt)
 const AZ = THREE.MathUtils.degToRad(119 + 0.88), ALT = THREE.MathUtils.degToRad(28);
@@ -142,7 +142,7 @@ function start() {
   if (!hasGL()) { msg.hidden = false; loadBox.hidden = true; return; }
   setup();
   const draco = new DRACOLoader().setDecoderPath(BASE + 'three/addons/libs/draco/');
-  const loader = new GLTFLoader().setDRACOLoader(draco);
+  const loader = gltf = new GLTFLoader().setDRACOLoader(draco);
   loadBox.hidden = false; progress(0);
   const get = (file, part, done) => loader.load(BASE + file, g => done(g.scene),
     e => { if (e.total) progress(part[0] + (part[1] - part[0]) * e.loaded / e.total); },
@@ -161,16 +161,59 @@ function activate() {
   box.classList.add('live');
 }
 
-function home() {
+function fly(pos, target, ms = 900) {
   const p0 = camera.position.clone(), t0 = controls.target.clone(), t1 = performance.now();
   const step = now => {
-    const k = Math.min(1, (now - t1) / 900), e = k * k * (3 - 2 * k);
-    camera.position.lerpVectors(p0, HOME.pos, e); controls.target.lerpVectors(t0, HOME.target, e);
+    const k = Math.min(1, (now - t1) / ms), e = k * k * (3 - 2 * k);
+    camera.position.lerpVectors(p0, pos, e); controls.target.lerpVectors(t0, target, e);
     dirty = true;
     if (k < 1) requestAnimationFrame(step);
   };
   requestAnimationFrame(step);
 }
+function home() { fly(HOME.pos, HOME.target); }
+
+/* ---------------- gardens: one at a time, loaded on the first click (model3d/gardens/<id>.glb, gardens.json) ---------------- */
+const gardens = {};            // id -> THREE.Group once loaded
+let gindex = null, current = '';
+const vision = box.querySelector('.m3dvision');
+const gname = document.getElementById('m3dgname'), gd1 = document.getElementById('m3dgd1'), gd2 = document.getElementById('m3dgd2');
+const txt = k => { try { const l = document.documentElement.lang === 'hr' ? 'hr' : 'en'; return (T[l] && T[l][k]) || ''; } catch (e) { return ''; } };
+function label(id) {
+  const set = (el, k) => { if (k) { el.dataset.i18n = k; el.textContent = txt(k); } else { delete el.dataset.i18n; el.textContent = ''; } };
+  if (id) { set(gname, 'g.' + id); set(gd1, 'g.' + id + '.d1'); set(gd2, 'g.' + id + '.d2'); }
+  else { set(gname, ''); set(gd1, 'm3d.pick'); set(gd2, ''); }
+}
+async function index() {
+  if (!gindex) gindex = Object.fromEntries((await (await fetch(BASE + 'gardens/gardens.json')).json()).map(g => [g.id, g]));
+  return gindex;
+}
+function showOnly(id) {
+  for (const [k, g] of Object.entries(gardens)) g.visible = k === id;
+  vision.hidden = !id; dirty = true;
+}
+async function pick(id) {
+  current = id;
+  document.querySelectorAll('#m3dmenu button[data-g]').forEach(b => b.classList.toggle('on', b.dataset.g === id));
+  label(id);
+  activate();
+  if (!gltf) return;                      // no WebGL here
+  if (!id) { showOnly(''); home(); return; }
+  const info = (await index())[id];
+  const r = info.radius, d = THREE.MathUtils.clamp(r * 2.7 + 28, 55, 320), el = THREE.MathUtils.degToRad(36);
+  const az = THREE.MathUtils.degToRad(info.view_from);
+  const target = new THREE.Vector3(...info.focus);
+  const pos = target.clone().add(new THREE.Vector3(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, -Math.cos(az) * Math.cos(el) * d));
+  fly(pos, target, 1200);
+  showOnly(id);
+  if (!gardens[id]) {
+    gltf.load(BASE + 'gardens/' + id + '.glb', g => {
+      g.scene.traverse(o => { if (o.isMesh) { o.material.side = THREE.FrontSide; } });
+      gardens[id] = g.scene; scene.add(g.scene); showOnly(current);
+    }, undefined, err => console.warn('model3d garden', id, err));
+  }
+}
+document.querySelectorAll('#m3dmenu button[data-g]').forEach(b => b.addEventListener('click', () => pick(b.dataset.g)));
 
 function fullscreen() {
   const doc = document;
@@ -204,4 +247,5 @@ new IntersectionObserver(es => {
 }, { rootMargin: '250px 0px' }).observe(box);
 
 window.__m3d = { get model() { return model; }, get camera() { return camera; }, get controls() { return controls; },
-                 get ready() { return box.classList.contains('full'); }, activate };
+                 get ready() { return box.classList.contains('full'); }, activate, pick,
+                 get gardensLoaded() { return Object.keys(gardens); } };

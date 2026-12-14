@@ -1,0 +1,211 @@
+[
+ {
+  "id": "ether",
+  "focus": [
+   -20.7,
+   13.2,
+   -8.2
+  ],
+  "radius": 53.6,
+  "view_from": 235,
+  "bytes": 33464
+ },
+ {
+  "id": "water",
+  "focus": [
+   3.9,
+   11.1,
+   -34.1
+  ],
+  "radius": 20.6,
+  "view_from": 235,
+  "bytes": 23836
+ },
+ {
+  "id": "fire",
+  "focus": [
+   3.9,
+   17.5,
+   17.8
+  ],
+  "radius": 13.7,
+  "view_from": 235,
+  "bytes": 18876
+ },
+ {
+  "id": "earth",
+  "focus": [
+   -45.3,
+   10.4,
+   16.5
+  ],
+  "radius": 12.9,
+  "view_from": 235,
+  "bytes": 23488
+ },
+ {
+  "id": "air",
+  "focus": [
+   -46.3,
+   9.2,
+   -33.7
+  ],
+  "radius": 14.1,
+  "view_from": 235,
+  "bytes": 19504
+ },
+ {
+  "id": "sound",
+  "focus": [
+   88.4,
+   26.6,
+   -106.3
+  ],
+  "radius": 14.8,
+  "view_from": 230,
+  "bytes": 30424
+ },
+ {
+  "id": "stones",
+  "focus": [
+   31.1,
+   5.9,
+   -74.4
+  ],
+  "radius": 12.6,
+  "view_from": 235,
+  "bytes": 8132
+ },
+ {
+  "id": "amphi",
+  "focus": [
+   45.2,
+   11.9,
+   -38.6
+  ],
+  "radius": 12.2,
+  "view_from": 246,
+  "bytes": 17196
+ },
+ {
+  "id": "voice",
+  "focus": [
+   30.2,
+   4.5,
+   -90.9
+  ],
+  "radius": 31.7,
+  "view_from": 235,
+  "bytes": 18876
+ },
+ {
+  "id": "table",
+  "focus": [
+   -34.2,
+   11.5,
+   65.3
+  ],
+  "radius": 27.5,
+  "view_from": 235,
+  "bytes": 14008
+ },
+ {
+  "id": "grain",
+  "focus": [
+   -82.3,
+   5.3,
+   73.8
+  ],
+  "radius": 32.5,
+  "view_from": 235,
+  "bytes": 19196
+ },
+ {
+  "id": "forest",
+  "focus": [
+   -122.3,
+   3.2,
+   83.6
+  ],
+  "radius": 31.5,
+  "view_from": 235,
+  "bytes": 53896
+ },
+ {
+  "id": "bunja",
+  "focus": [
+   89.4,
+   31.7,
+   13.0
+  ],
+  "radius": 38.5,
+  "view_from": 255,
+  "bytes": 39640
+ },
+ {
+  "id": "crafts",
+  "focus": [
+   14.5,
+   16.0,
+   103.0
+  ],
+  "radius": 15.3,
+  "view_from": 235,
+  "bytes": 23664
+ },
+ {
+  "id": "move",
+  "focus": [
+   44.0,
+   26.6,
+   68.7
+  ],
+  "radius": 9.9,
+  "view_from": 235,
+  "bytes": 11096
+ },
+ {
+  "id": "arom",
+  "focus": [
+   130.0,
+   39.8,
+   20.0
+  ],
+  "radius": 21.2,
+  "view_from": 235,
+  "bytes": 48928
+ },
+ {
+  "id": "wild",
+  "focus": [
+   47.0,
+   18.9,
+   -142.2
+  ],
+  "radius": 22.8,
+  "view_from": 235,
+  "bytes": 26724
+ },
+ {
+  "id": "bush",
+  "focus": [
+   109.8,
+   36.9,
+   25.5
+  ],
+  "radius": 23.4,
+  "view_from": 235,
+  "bytes": 25820
+ },
+ {
+  "id": "dance",
+  "focus": [
+   -225.6,
+   7.6,
+   126.6
+  ],
+  "radius": 12.8,
+  "view_from": 70,
+  "bytes": 11920
+ }
+]
