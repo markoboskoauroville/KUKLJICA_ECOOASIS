@@ -1,6 +1,15 @@
 [
  {
   "id": "ether",
+  "slug": "ether",
+  "name_en": "Ether, the silent centre",
+  "name_hr": "Eter, tiho sredi\u0161te",
+  "glb": "/model3d/gardens/ether.glb",
+  "target": [
+   -20.7,
+   13.2,
+   -8.2
+  ],
   "focus": [
    -20.7,
    13.2,
@@ -12,6 +21,15 @@
  },
  {
   "id": "water",
+  "slug": "water",
+  "name_en": "Water garden",
+  "name_hr": "Vrt vode",
+  "glb": "/model3d/gardens/water.glb",
+  "target": [
+   3.9,
+   11.1,
+   -34.1
+  ],
   "focus": [
    3.9,
    11.1,
@@ -23,6 +41,15 @@
  },
  {
   "id": "fire",
+  "slug": "fire",
+  "name_en": "Fire garden",
+  "name_hr": "Vrt vatre",
+  "glb": "/model3d/gardens/fire.glb",
+  "target": [
+   3.9,
+   17.5,
+   17.8
+  ],
   "focus": [
    3.9,
    17.5,
@@ -34,6 +61,15 @@
  },
  {
   "id": "earth",
+  "slug": "earth",
+  "name_en": "Earth garden",
+  "name_hr": "Vrt zemlje",
+  "glb": "/model3d/gardens/earth.glb",
+  "target": [
+   -45.3,
+   10.4,
+   16.5
+  ],
   "focus": [
    -45.3,
    10.4,
@@ -45,6 +81,15 @@
  },
  {
   "id": "air",
+  "slug": "air",
+  "name_en": "Air garden",
+  "name_hr": "Vrt zraka",
+  "glb": "/model3d/gardens/air.glb",
+  "target": [
+   -46.3,
+   9.2,
+   -33.7
+  ],
   "focus": [
    -46.3,
    9.2,
@@ -56,6 +101,15 @@
  },
  {
   "id": "sound",
+  "slug": "sound",
+  "name_en": "Sound garden and temple",
+  "name_hr": "Vrt zvuka i hram",
+  "glb": "/model3d/gardens/sound.glb",
+  "target": [
+   88.4,
+   26.6,
+   -106.3
+  ],
   "focus": [
    88.4,
    26.6,
@@ -67,6 +121,15 @@
  },
  {
   "id": "stones",
+  "slug": "stones",
+  "name_en": "Circle of twelve stones",
+  "name_hr": "Krug dvanaest kamenova",
+  "glb": "/model3d/gardens/stones.glb",
+  "target": [
+   31.1,
+   5.9,
+   -74.4
+  ],
   "focus": [
    31.1,
    5.9,
@@ -78,6 +141,15 @@
  },
  {
   "id": "amphi",
+  "slug": "amphi",
+  "name_en": "Amphitheatre",
+  "name_hr": "Amfiteatar",
+  "glb": "/model3d/gardens/amphi.glb",
+  "target": [
+   45.2,
+   11.9,
+   -38.6
+  ],
   "focus": [
    45.2,
    11.9,
@@ -89,6 +161,15 @@
  },
  {
   "id": "voice",
+  "slug": "voice",
+  "name_en": "Voice and drum garden",
+  "name_hr": "Vrt glasa i bubnjeva",
+  "glb": "/model3d/gardens/voice.glb",
+  "target": [
+   30.2,
+   4.5,
+   -90.9
+  ],
   "focus": [
    30.2,
    4.5,
@@ -100,6 +181,15 @@
  },
  {
   "id": "table",
+  "slug": "table",
+  "name_en": "Long table and kitchen garden",
+  "name_hr": "Dugi stol i kuhinjski vrt",
+  "glb": "/model3d/gardens/table.glb",
+  "target": [
+   -34.2,
+   11.5,
+   65.3
+  ],
   "focus": [
    -34.2,
    11.5,
@@ -111,6 +201,15 @@
  },
  {
   "id": "grain",
+  "slug": "grain",
+  "name_en": "Grain and bean garden",
+  "name_hr": "Vrt \u017eita i mahunarki",
+  "glb": "/model3d/gardens/grain.glb",
+  "target": [
+   -82.3,
+   5.3,
+   73.8
+  ],
   "focus": [
    -82.3,
    5.3,
@@ -122,6 +221,15 @@
  },
  {
   "id": "forest",
+  "slug": "forest",
+  "name_en": "Food forest",
+  "name_hr": "Jestiva \u0161uma",
+  "glb": "/model3d/gardens/forest.glb",
+  "target": [
+   -122.3,
+   3.2,
+   83.6
+  ],
   "focus": [
    -122.3,
    3.2,
@@ -133,6 +241,15 @@
  },
  {
   "id": "bunja",
+  "slug": "bunja",
+  "name_en": "Bunja homes",
+  "name_hr": "Ku\u0107e bunje",
+  "glb": "/model3d/gardens/bunja.glb",
+  "target": [
+   89.4,
+   31.7,
+   13.0
+  ],
   "focus": [
    89.4,
    31.7,
@@ -144,6 +261,15 @@
  },
  {
   "id": "crafts",
+  "slug": "crafts",
+  "name_en": "Crafts yard",
+  "name_hr": "Zanatsko dvori\u0161te",
+  "glb": "/model3d/gardens/crafts.glb",
+  "target": [
+   14.5,
+   16.0,
+   103.0
+  ],
   "focus": [
    14.5,
    16.0,
@@ -155,6 +281,15 @@
  },
  {
   "id": "move",
+  "slug": "move",
+  "name_en": "Movement garden",
+  "name_hr": "Vrt pokreta",
+  "glb": "/model3d/gardens/move.glb",
+  "target": [
+   44.0,
+   26.6,
+   68.7
+  ],
   "focus": [
    44.0,
    26.6,
@@ -166,6 +301,15 @@
  },
  {
   "id": "arom",
+  "slug": "arom",
+  "name_en": "Aromatic terraces and bees",
+  "name_hr": "Aromati\u010dne terase i p\u010dele",
+  "glb": "/model3d/gardens/arom.glb",
+  "target": [
+   130.0,
+   39.8,
+   20.0
+  ],
   "focus": [
    130.0,
    39.8,
@@ -177,6 +321,15 @@
  },
  {
   "id": "wild",
+  "slug": "wild",
+  "name_en": "Wild edibles",
+  "name_hr": "Samonikle jestive biljke",
+  "glb": "/model3d/gardens/wild.glb",
+  "target": [
+   47.0,
+   18.9,
+   -142.2
+  ],
   "focus": [
    47.0,
    18.9,
@@ -188,6 +341,15 @@
  },
  {
   "id": "bush",
+  "slug": "bush",
+  "name_en": "Bushcraft garden",
+  "name_hr": "Vrt vje\u0161tina u prirodi",
+  "glb": "/model3d/gardens/bush.glb",
+  "target": [
+   109.8,
+   36.9,
+   25.5
+  ],
   "focus": [
    109.8,
    36.9,
@@ -199,6 +361,15 @@
  },
  {
   "id": "dance",
+  "slug": "dance",
+  "name_en": "Fire and dance circle",
+  "name_hr": "Krug vatre i plesa",
+  "glb": "/model3d/gardens/dance.glb",
+  "target": [
+   -225.6,
+   7.6,
+   126.6
+  ],
   "focus": [
    -225.6,
    7.6,

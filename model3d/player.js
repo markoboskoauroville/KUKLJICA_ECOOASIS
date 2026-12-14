@@ -88,8 +88,9 @@ function keepAbove() {
   } else if (camera.position.y < 12) camera.position.y = 12;
 }
 
-function frame() {
+function frame(now) {
   if (!visible) return;
+  if (tour) tourStep(now);
   if (controls.enabled || dirty) {
     controls.update();
     keepAbove();
@@ -192,27 +193,68 @@ function showOnly(id) {
   for (const [k, g] of Object.entries(gardens)) g.visible = k === id;
   vision.hidden = !id; dirty = true;
 }
-async function pick(id) {
+function loadGarden(id) {
+  if (gardens[id] || !gltf) return Promise.resolve();
+  if (!loadGarden.p) loadGarden.p = {};
+  return loadGarden.p[id] || (loadGarden.p[id] = new Promise(res => gltf.load(BASE + 'gardens/' + id + '.glb', g => {
+    gardens[id] = g.scene; scene.add(g.scene); showOnly(current); res();
+  }, undefined, err => { console.warn('model3d garden', id, err); res(); })));
+}
+async function pick(id, opt = {}) {
   current = id;
   document.querySelectorAll('#m3dmenu button[data-g]').forEach(b => b.classList.toggle('on', b.dataset.g === id));
   label(id);
-  activate();
+  if (!opt.tour) { stopTour(); activate(); }
   if (!gltf) return;                      // no WebGL here
-  if (!id) { showOnly(''); home(); return; }
-  const info = (await index())[id];
-  const r = info.radius, d = THREE.MathUtils.clamp(r * 2.7 + 28, 55, 320), el = THREE.MathUtils.degToRad(36);
-  const az = THREE.MathUtils.degToRad(info.view_from);
-  const target = new THREE.Vector3(...info.focus);
-  const pos = target.clone().add(new THREE.Vector3(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, -Math.cos(az) * Math.cos(el) * d));
-  fly(pos, target, 1200);
   showOnly(id);
-  if (!gardens[id]) {
-    gltf.load(BASE + 'gardens/' + id + '.glb', g => {
-      g.scene.traverse(o => { if (o.isMesh) { o.material.side = THREE.FrontSide; } });
-      gardens[id] = g.scene; scene.add(g.scene); showOnly(current);
-    }, undefined, err => console.warn('model3d garden', id, err));
+  if (!id) { if (!opt.tour) home(); return; }
+  if (!opt.tour) {
+    const info = (await index())[id];
+    const r = info.radius, d = THREE.MathUtils.clamp(r * 2.7 + 28, 55, 320), el = THREE.MathUtils.degToRad(36);
+    const az = THREE.MathUtils.degToRad(info.view_from);
+    const target = new THREE.Vector3(...info.focus);
+    const pos = target.clone().add(new THREE.Vector3(Math.sin(az) * Math.cos(el) * d, Math.sin(el) * d, -Math.cos(az) * Math.cos(el) * d));
+    fly(pos, target, 1200);
+  }
+  loadGarden(id);
+}
+
+/* ---------------- the tour: a slow orbit (60 s a turn) while the layers switch on one after another ----------------
+   Every button in #m3dmenu with data-tour="<kind>:<id>" is one step, in menu order; TOUR_KINDS says how to show a kind.
+   A later "trees" menu joins the same tour by giving its buttons data-tour="t:<id>" and adding TOUR_KINDS.t. */
+const TOUR_KINDS = { g: id => pick(id, { tour: true }) };
+const TOUR = { centre: new THREE.Vector3(-21, 12, -8), radius: 300, height: 195, turn: 60000, step: 4000 };
+const tourBtn = document.getElementById('m3dtour'), tourName = box.querySelector('.m3dtourname');
+let tour = null;
+function tourStep(now) {
+  if (!tour.t0) { tour.t0 = now; tour.a0 = Math.atan2(camera.position.x - TOUR.centre.x, camera.position.z - TOUR.centre.z); }
+  const t = now - tour.t0, a = tour.a0 + 2 * Math.PI * t / TOUR.turn, ease = Math.min(1, t / 2500);
+  const want = new THREE.Vector3(TOUR.centre.x + Math.sin(a) * TOUR.radius, TOUR.height, TOUR.centre.z + Math.cos(a) * TOUR.radius);
+  camera.position.lerp(want, ease < 1 ? 0.05 : 1); controls.target.lerp(TOUR.centre, ease < 1 ? 0.05 : 1);
+  dirty = true;
+  const k = Math.floor(t / TOUR.step);
+  if (k !== tour.k) {
+    tour.k = k;
+    if (k < tour.steps.length) {
+      const [kind, id] = tour.steps[k].split(':'); TOUR_KINDS[kind](id);
+      tourName.textContent = txt((kind === 'g' ? 'g.' : kind + '.') + id); tourName.hidden = false;
+    } else if (k === tour.steps.length) { pick('', { tour: true }); tourName.hidden = true; }
+    else stopTour();
   }
 }
+function startTour() {
+  activate(); if (!gltf) return;
+  tour = { steps: [...document.querySelectorAll('#m3dmenu [data-tour]')].map(b => b.dataset.tour), k: -1 };
+  tour.steps.forEach(s => { const [kind, id] = s.split(':'); if (kind === 'g') loadGarden(id); });
+  controls.enabled = false; tourBtn.setAttribute('aria-pressed', 'true');
+}
+function stopTour() {
+  if (!tour) return;
+  tour = null; tourName.hidden = true; tourBtn.setAttribute('aria-pressed', 'false');
+  if (controls) controls.enabled = active;
+}
+tourBtn.addEventListener('click', () => tour ? stopTour() : startTour());
+['pointerdown', 'wheel', 'touchstart'].forEach(ev => stage.addEventListener(ev, () => { if (tour) { stopTour(); dirty = true; } }, { passive: true }));
 document.querySelectorAll('#m3dmenu button[data-g]').forEach(b => b.addEventListener('click', () => pick(b.dataset.g)));
 
 function fullscreen() {
@@ -248,4 +290,4 @@ new IntersectionObserver(es => {
 
 window.__m3d = { get model() { return model; }, get camera() { return camera; }, get controls() { return controls; },
                  get ready() { return box.classList.contains('full'); }, activate, pick,
-                 get gardensLoaded() { return Object.keys(gardens); } };
+                 get gardensLoaded() { return Object.keys(gardens); }, startTour, get touring() { return !!tour; } };
