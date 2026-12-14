@@ -107,17 +107,17 @@
   "glb": "/model3d/gardens/sound.glb",
   "target": [
    88.4,
-   26.6,
-   -106.3
+   26.7,
+   -106.4
   ],
   "focus": [
    88.4,
-   26.6,
-   -106.3
+   26.7,
+   -106.4
   ],
   "radius": 14.8,
   "view_from": 230,
-  "bytes": 30424
+  "bytes": 50116
  },
  {
   "id": "stones",
@@ -246,18 +246,18 @@
   "name_hr": "Ku\u0107e bunje",
   "glb": "/model3d/gardens/bunja.glb",
   "target": [
-   89.4,
-   31.7,
-   13.0
+   89.7,
+   31.4,
+   11.0
   ],
   "focus": [
-   89.4,
-   31.7,
-   13.0
+   89.7,
+   31.4,
+   11.0
   ],
-  "radius": 38.5,
+  "radius": 41.4,
   "view_from": 255,
-  "bytes": 39640
+  "bytes": 114020
  },
  {
   "id": "crafts",
