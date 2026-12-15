@@ -5,7 +5,8 @@ The slugs and order are the FUTURE list in index.html; a new place = one line he
 import os, sys
 from PIL import Image
 import numpy as np
-REELS = os.path.expanduser(sys.argv[1] if len(sys.argv) > 1 else "~/Developer/MANTRA_ISHVARA_VIDEO_REELS")
+_ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+REELS = os.path.expanduser(_ARGS[0] if _ARGS else "~/Developer/MANTRA_ISHVARA_VIDEO_REELS")
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # slug -> sheet file, in the order of the walk (bay view first, temple last).
 PLACES = {
