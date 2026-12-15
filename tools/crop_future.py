@@ -44,7 +44,15 @@ def trim_cream(im):
     while b - t > 100 and cream(g[b - 1, l:r]): b -= 1
     return im.crop((l + 1 if l else 0, t + 1 if t else 0, r - 1 if r < im.width else r, b - 1 if b < im.height else b))
 os.makedirs(f"{SITE}/img/future", exist_ok=True)
+# 14-15.12.2026: these pictures were regenerated with the true Brac bunja (bunja_reference in the private repo) or
+# hand-cropped so the wrong cones are out of frame. The old sheets show the WRONG house shape: never overwrite them
+# from a sheet unless the sheet itself is remade with the true shape, then pass --force.
+KEEP = {"bay", "gate", "food", "village", "crafts", "garden", "stones", "drum", "amphi", "bunja-out", "temple", "bunja-in"}
+FORCE = "--force" in sys.argv
 for slug, name in PLACES.items():
+    if slug in KEEP and not FORCE:
+        print(f"skip {slug}: regenerated picture kept (use --force only after its sheet is remade with the true bunja)")
+        continue
     box = None
     if isinstance(name, tuple):
         name, box = name
