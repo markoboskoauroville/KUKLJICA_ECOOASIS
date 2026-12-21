@@ -452,7 +452,7 @@ async function open3d() {
   const bb = new THREE.Box3().setFromObject(g.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3()).length();
   const ctl = new OrbitControls(cam, r.domElement); ctl.target.copy(c); ctl.enableDamping = true; ctl.maxPolarAngle = 1.45;
   ctl.minDistance = s * 0.25; ctl.maxDistance = s * 2.5;
-  cam.position.set(c.x - s * 0.45, c.y + s * 0.3, c.z + s * 0.55);
+  cam.position.set(c.x - s * 0.5, c.y + s * 0.38, c.z + s * 0.78);
   box.querySelector('.poster').remove(); btn.remove(); box.prepend(r.domElement);
   const fit = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
   new ResizeObserver(fit).observe(box); fit();
