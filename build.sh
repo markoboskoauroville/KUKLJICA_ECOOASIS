@@ -6,6 +6,7 @@ cp -r img dist/
 cp -r tri dist/
 cp -r mantra dist/
 cp -r community dist/
+cp -r dalmatian-works dist/
 cp -r model3d dist/
 cp _headers dist/
 touch dist/.nojekyll

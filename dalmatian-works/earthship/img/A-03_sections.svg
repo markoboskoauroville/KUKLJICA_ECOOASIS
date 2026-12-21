@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect width="420" height="297" fill="#0E3557"/>
+<rect x="8" y="8" width="404" height="281" fill="none" stroke="#EAF2FA" stroke-width="0.6"/>
+<rect x="10" y="10" width="400" height="277" fill="none" stroke="#EAF2FA" stroke-width="0.2"/>
+<defs><clipPath id="c"><rect x="10" y="10" width="400" height="277"/></clipPath></defs>
+<g clip-path="url(#c)"><polyline points="40.00,116.31 45.00,115.43 50.00,114.53 55.00,113.65 60.00,112.77 65.00,111.90 70.00,111.00 75.00,110.15 80.00,109.25 85.00,108.38 90.00,107.51 95.00,106.66 100.00,105.80 105.00,104.96 110.00,104.09 115.00,103.22 120.00,102.37 125.00,101.50 130.00,100.67 135.00,99.78 140.00,98.92 145.00,98.06 150.00,97.18 155.00,96.29 160.00,95.41 165.00,94.53 170.00,93.64 175.00,92.72 180.00,91.86 185.00,90.97 190.00,90.07 195.00,89.12 200.00,88.19 205.00,87.24 210.00,86.29 215.00,85.36 220.00,84.42 225.00,83.49 230.00,82.57 235.00,81.64 240.00,80.73 245.00,79.78 250.00,78.85 255.00,77.90 260.00,76.95 265.00,76.04 270.00,75.10 275.00,74.17 280.00,73.29 285.00,72.38 290.00,71.49 295.00,70.63" stroke="#9CC3E6" stroke-width="0.4" fill="none" fill-opacity="1.0" stroke-dasharray="2 1"/>
+<text x="42.50" y="110.31" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#9CC3E6" text-anchor="start" font-weight="normal">ground today</text>
+<polygon points="64.00,113.25 91.00,113.25 91.00,111.50 64.00,111.50" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<line x1="64.00" y1="96.50" x2="91.00" y2="96.50" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="58.50,94.25 77.50,85.09 96.50,94.25" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<text x="77.50" y="104.00" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Sleeping room</text>
+<text x="77.50" y="107.50" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#9CC3E6" text-anchor="middle" font-weight="normal">h 3.0 m</text>
+<polygon points="95.00,113.25 122.00,113.25 122.00,111.50 95.00,111.50" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<line x1="95.00" y1="95.50" x2="122.00" y2="95.50" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="89.50,93.25 108.50,84.09 127.50,93.25" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<text x="108.50" y="103.50" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Living room</text>
+<text x="108.50" y="107.00" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#9CC3E6" text-anchor="middle" font-weight="normal">h 3.2 m</text>
+<polygon points="126.00,105.75 181.00,105.75 181.00,104.00 126.00,104.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<polygon points="185.00,98.25 212.00,98.25 212.00,96.50 185.00,96.50" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<line x1="185.00" y1="79.50" x2="212.00" y2="79.50" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="179.50,77.25 198.50,68.09 217.50,77.25" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<text x="198.50" y="88.00" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Meeting room</text>
+<text x="198.50" y="91.50" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#9CC3E6" text-anchor="middle" font-weight="normal">h 3.4 m</text>
+<polygon points="216.00,90.75 243.00,90.75 243.00,89.00 216.00,89.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<line x1="216.00" y1="72.00" x2="243.00" y2="72.00" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="210.50,69.75 229.50,60.59 248.50,69.75" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<text x="229.50" y="80.50" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Audio studio</text>
+<text x="229.50" y="84.00" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#9CC3E6" text-anchor="middle" font-weight="normal">h 3.4 m</text>
+<polygon points="247.00,85.75 274.00,85.75 274.00,84.00 247.00,84.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<line x1="247.00" y1="63.00" x2="274.00" y2="63.00" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="241.50,60.75 260.50,51.59 279.50,60.75" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<text x="260.50" y="73.50" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Video studio</text>
+<text x="260.50" y="77.00" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#9CC3E6" text-anchor="middle" font-weight="normal">h 4.2 m</text>
+<polygon points="60.00,115.50 64.00,115.50 64.00,94.25 60.00,94.25" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="91.00,115.50 95.00,115.50 95.00,93.25 91.00,93.25" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="122.00,115.50 126.00,115.50 126.00,93.25 122.00,93.25" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="181.00,108.00 185.00,108.00 185.00,77.25 181.00,77.25" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="212.00,100.50 216.00,100.50 216.00,69.75 212.00,69.75" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="243.00,93.00 247.00,93.00 247.00,60.75 243.00,60.75" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="274.00,88.00 278.00,88.00 278.00,60.75 274.00,60.75" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="151.00,104.00 151.50,81.50 155.50,81.50 156.00,104.00" stroke="#8FD19E" stroke-width="0.3" fill="#8FD19E" fill-opacity="0.7"/>
+<path d="M 116.0 76.5 C 111.0 44.0 143.5 29.0 153.5 34.0 C 163.5 29.0 196.0 44.0 191.0 76.5 Z" stroke="#8FD19E" stroke-width="0.4" fill="#8FD19E" fill-opacity="0.3" fill-rule="evenodd"/>
+<text x="153.50" y="59.00" font-family="Helvetica, Arial, sans-serif" font-size="2.6" fill="#8FD19E" text-anchor="middle" font-weight="bold">THE OAK</text>
+<text x="153.50" y="63.00" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#8FD19E" text-anchor="middle" font-weight="normal">court open to the sky</text>
+<text x="65.50" y="110.25" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 13.3</text>
+<text x="96.50" y="110.25" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 13.3</text>
+<text x="127.50" y="102.75" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 14.8</text>
+<text x="186.50" y="95.25" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 16.3</text>
+<text x="217.50" y="87.75" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 17.8</text>
+<text x="248.50" y="82.75" font-family="Helvetica, Arial, sans-serif" font-size="1.9" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 18.8</text>
+<text x="40.00" y="30.50" font-family="Helvetica, Arial, sans-serif" font-size="3.0" fill="#EAF2FA" text-anchor="start" font-weight="bold">SECTION A-A  (long, through the rooms, 1:200)</text>
+<line x1="60.00" y1="116.50" x2="60.00" y2="116.50" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="278.00" y1="116.50" x2="278.00" y2="116.50" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="60.00" y1="116.50" x2="278.00" y2="116.50" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="59.10" y1="117.40" x2="60.90" y2="115.60" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="277.10" y1="117.40" x2="278.90" y2="115.60" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="169.00" y="116.10" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#9CC3E6" text-anchor="middle" font-weight="normal">43.60</text>
+<polyline points="14.00,237.07 18.00,236.73 22.00,236.38 26.00,236.03 30.00,235.68 34.00,235.32 38.00,234.95 42.00,234.58 46.00,234.21 50.00,233.83 54.00,233.45 58.00,233.08 62.00,232.71 66.00,232.35 70.00,232.00 74.00,231.66 78.00,231.33 82.00,231.02 86.00,230.72 90.00,230.44 94.00,230.18 98.00,229.93 102.00,229.70 106.00,229.47 110.00,229.26 114.00,229.05 118.00,228.85 122.00,228.66 126.00,228.48 130.00,228.30" stroke="#9CC3E6" stroke-width="0.4" fill="none" fill-opacity="1.0" stroke-dasharray="2 1"/>
+<polygon points="83.60,241.20 83.60,221.80 104.40,224.20 130.00,228.30 130.00,241.20" stroke="#5F8DB5" stroke-width="0.25" fill="#5F8DB5" fill-opacity="0.35"/>
+<polygon points="35.60,239.40 80.40,239.40 80.40,238.00 35.60,238.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<polygon points="80.40,241.20 83.60,241.20 83.60,223.40 80.40,223.40" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="35.60,241.20 38.00,241.20 38.00,236.00 35.60,236.00" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<line x1="37.80" y1="236.00" x2="37.80" y2="224.80" stroke="#7CC7E8" stroke-width="0.7"/>
+<polygon points="36.80,224.80 50.00,224.80 50.00,223.60 36.80,223.60" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.7"/>
+<polygon points="38.00,223.60 32.00,225.78 32.00,225.46 38.00,223.28" stroke="#F2C46D" stroke-width="0.3" fill="#F2C46D" fill-opacity="0.8"/>
+<text x="34.00" y="228.40" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="end" font-weight="normal">PV awning</text>
+<line x1="50.00" y1="238.00" x2="50.00" y2="225.20" stroke="#7CC7E8" stroke-width="0.45"/>
+<line x1="50.00" y1="225.20" x2="80.40" y2="225.20" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="54.40,223.40 69.60,216.07 84.80,223.40" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<polygon points="73.60,218.47 73.60,214.07 77.60,214.07 77.60,218.47" stroke="#9CC3E6" stroke-width="0.3" fill="#0E3557" fill-opacity="1.0"/>
+<text x="75.60" y="210.47" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#9CC3E6" text-anchor="middle" font-weight="normal">vent</text>
+<text x="65.20" y="232.40" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Living room</text>
+<line x1="20.00" y1="173.84" x2="38.00" y2="224.80" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="19.00" y="172.84" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 June noon 71°</text>
+<line x1="14.00" y1="223.37" x2="38.00" y2="234.00" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="13.00" y="222.37" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 Dec noon 24°</text>
+<text x="14.00" y="168.00" font-family="Helvetica, Arial, sans-serif" font-size="2.8" fill="#EAF2FA" text-anchor="start" font-weight="bold">SECTION B-B  (living room)</text>
+<text x="36.80" y="245.20" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 13.3</text>
+<line x1="38.00" y1="248.40" x2="38.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="50.00" y1="248.40" x2="50.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="38.00" y1="248.40" x2="50.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="37.10" y1="249.30" x2="38.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="49.10" y1="249.30" x2="50.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="44.00" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">3.0</text>
+<line x1="50.00" y1="248.40" x2="50.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="80.40" y1="248.40" x2="80.40" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="50.00" y1="248.40" x2="80.40" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="49.10" y1="249.30" x2="50.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="79.50" y1="249.30" x2="81.30" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="65.20" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">7.6</text>
+<polyline points="145.00,236.39 149.00,236.02 153.00,235.69 157.00,235.36 161.00,235.04 165.00,234.73 169.00,234.42 173.00,234.11 177.00,233.78 181.00,233.45 185.00,233.11 189.00,232.77 193.00,232.43 197.00,232.10 201.00,231.79 205.00,231.50 209.00,231.22 213.00,230.95 217.00,230.70 221.00,230.45 225.00,230.20 229.00,229.97 233.00,229.73 237.00,229.51 241.00,229.29 245.00,229.09 249.00,228.88 253.00,228.69 257.00,228.51 261.00,228.34" stroke="#9CC3E6" stroke-width="0.4" fill="none" fill-opacity="1.0" stroke-dasharray="2 1"/>
+<polygon points="220.20,241.20 220.20,232.40 241.00,227.69 261.00,228.34 261.00,241.20" stroke="#5F8DB5" stroke-width="0.25" fill="#5F8DB5" fill-opacity="0.35"/>
+<polygon points="166.60,239.40 217.00,239.40 217.00,238.00 166.60,238.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<polygon points="217.00,241.20 220.20,241.20 220.20,234.00 217.00,234.00" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="166.60,241.20 169.00,241.20 169.00,236.00 166.60,236.00" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<line x1="168.80" y1="236.00" x2="168.80" y2="224.80" stroke="#7CC7E8" stroke-width="0.7"/>
+<polygon points="167.80,224.80 181.00,225.60 181.00,224.40 167.80,223.60" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.7"/>
+<polygon points="169.00,223.60 163.00,225.78 163.00,225.46 169.00,223.28" stroke="#F2C46D" stroke-width="0.3" fill="#F2C46D" fill-opacity="0.8"/>
+<text x="165.00" y="228.40" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="end" font-weight="normal">PV awning</text>
+<polygon points="197.40,238.00 197.80,220.00 201.00,220.00 201.40,238.00" stroke="#8FD19E" stroke-width="0.3" fill="#8FD19E" fill-opacity="0.7"/>
+<circle cx="199.40" cy="200.00" r="26.00" stroke="#8FD19E" stroke-width="0.4" fill="#8FD19E" fill-opacity="0.3"/>
+<text x="199.40" y="200.00" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#8FD19E" text-anchor="middle" font-weight="bold">the oak</text>
+<line x1="151.00" y1="173.84" x2="169.00" y2="224.80" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="150.00" y="172.84" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 June noon 71°</text>
+<line x1="145.00" y1="223.37" x2="169.00" y2="234.00" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="144.00" y="222.37" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 Dec noon 24°</text>
+<text x="145.00" y="168.00" font-family="Helvetica, Arial, sans-serif" font-size="2.8" fill="#EAF2FA" text-anchor="start" font-weight="bold">SECTION C-C  (the oak court)</text>
+<text x="167.80" y="245.20" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 14.8</text>
+<line x1="169.00" y1="248.40" x2="169.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="181.00" y1="248.40" x2="181.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="169.00" y1="248.40" x2="181.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="168.10" y1="249.30" x2="169.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="180.10" y1="249.30" x2="181.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="175.00" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">3.0</text>
+<line x1="181.00" y1="248.40" x2="181.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="217.00" y1="248.40" x2="217.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="181.00" y1="248.40" x2="217.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="180.10" y1="249.30" x2="181.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="216.10" y1="249.30" x2="217.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="199.00" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">9.0</text>
+<polyline points="276.00,237.65 280.00,237.13 284.00,236.64 288.00,236.22 292.00,235.80 296.00,235.44 300.00,235.09 304.00,234.72 308.00,234.34 312.00,234.01 316.00,233.70 320.00,233.42 324.00,233.14 328.00,232.87 332.00,232.60 336.00,232.34 340.00,232.10 344.00,231.85 348.00,231.62 352.00,231.39 356.00,231.17 360.00,230.95 364.00,230.74 368.00,230.54 372.00,230.35 376.00,230.16 380.00,229.98 384.00,229.81 388.00,229.65 392.00,229.50" stroke="#9CC3E6" stroke-width="0.4" fill="none" fill-opacity="1.0" stroke-dasharray="2 1"/>
+<polygon points="343.20,241.20 343.20,221.00 364.00,223.40 392.00,229.50 392.00,241.20" stroke="#5F8DB5" stroke-width="0.25" fill="#5F8DB5" fill-opacity="0.35"/>
+<polygon points="297.60,239.40 340.00,239.40 340.00,238.00 297.60,238.00" stroke="#EAF2FA" stroke-width="0.25" fill="#EAF2FA" fill-opacity="0.5"/>
+<polygon points="340.00,241.20 343.20,241.20 343.20,222.60 340.00,222.60" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<polygon points="297.60,241.20 300.00,241.20 300.00,236.00 297.60,236.00" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.95"/>
+<line x1="299.80" y1="236.00" x2="299.80" y2="224.80" stroke="#7CC7E8" stroke-width="0.7"/>
+<polygon points="298.80,224.80 312.00,224.00 312.00,222.80 298.80,223.60" stroke="#EAF2FA" stroke-width="0.3" fill="#EAF2FA" fill-opacity="0.7"/>
+<polygon points="300.00,223.60 294.00,225.78 294.00,225.46 300.00,223.28" stroke="#F2C46D" stroke-width="0.3" fill="#F2C46D" fill-opacity="0.8"/>
+<text x="296.00" y="228.40" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="end" font-weight="normal">PV awning</text>
+<line x1="312.00" y1="238.00" x2="312.00" y2="224.40" stroke="#7CC7E8" stroke-width="0.45"/>
+<line x1="312.00" y1="224.40" x2="340.00" y2="224.40" stroke="#EAF2FA" stroke-width="0.4"/>
+<polygon points="314.00,222.60 329.20,215.27 344.40,222.60" stroke="#EAF2FA" stroke-width="0.4" fill="#2a5a85" fill-opacity="1.0"/>
+<polygon points="333.20,217.67 333.20,213.27 337.20,213.27 337.20,217.67" stroke="#9CC3E6" stroke-width="0.3" fill="#0E3557" fill-opacity="1.0"/>
+<text x="335.20" y="209.67" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#9CC3E6" text-anchor="middle" font-weight="normal">vent</text>
+<text x="326.00" y="232.40" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" text-anchor="middle" font-weight="normal">Audio studio</text>
+<polygon points="343.60,235.60 343.60,234.40 384.00,230.80 384.00,232.00" stroke="#7CC7E8" stroke-width="0.3" fill="#7CC7E8" fill-opacity="0.5"/>
+<text x="366.00" y="236.80" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#7CC7E8" text-anchor="middle" font-weight="normal">earth tube (cool air in)</text>
+<line x1="282.00" y1="173.84" x2="300.00" y2="224.80" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="281.00" y="172.84" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 June noon 71°</text>
+<line x1="276.00" y1="223.37" x2="300.00" y2="234.00" stroke="#F2C46D" stroke-width="0.3" stroke-dasharray="1.4 0.8"/>
+<text x="275.00" y="222.37" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">21 Dec noon 24°</text>
+<text x="276.00" y="168.00" font-family="Helvetica, Arial, sans-serif" font-size="2.8" fill="#EAF2FA" text-anchor="start" font-weight="bold">SECTION D-D  (audio studio, dug in)</text>
+<text x="298.80" y="245.20" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#F2C46D" text-anchor="start" font-weight="normal">▼ 17.8</text>
+<line x1="300.00" y1="248.40" x2="300.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="312.00" y1="248.40" x2="312.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="300.00" y1="248.40" x2="312.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="299.10" y1="249.30" x2="300.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="311.10" y1="249.30" x2="312.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="306.00" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">3.0</text>
+<line x1="312.00" y1="248.40" x2="312.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="340.00" y1="248.40" x2="340.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.18"/>
+<line x1="312.00" y1="248.40" x2="340.00" y2="248.40" stroke="#9CC3E6" stroke-width="0.22"/>
+<line x1="311.10" y1="249.30" x2="312.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<line x1="339.10" y1="249.30" x2="340.90" y2="247.50" stroke="#9CC3E6" stroke-width="0.3"/>
+<text x="326.00" y="248.00" font-family="Helvetica, Arial, sans-serif" font-size="1.7" fill="#9CC3E6" text-anchor="middle" font-weight="normal">7.0</text>
+<text x="14.00" y="266.00" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#EAF2FA" text-anchor="start" font-weight="normal">Wall top to apex: the bunja's low stone-slab cone on oak rafters, 10 cm boards, 20 cm sheep wool, membrane, slabs on battens.</text>
+<text x="14.00" y="270.50" font-family="Helvetica, Arial, sans-serif" font-size="2.1" fill="#EAF2FA" text-anchor="start" font-weight="normal">Glass upright, 2.8 m high; the 1.5 m PV awning shades it fully at summer noon, the winter sun comes in under it.</text></g>
+<rect x="300" y="262" width="110" height="27" fill="#0E3557"/><rect x="300" y="262" width="110" height="27" fill="none" stroke="#EAF2FA" stroke-width="0.4"/>
+<line x1="300" y1="271" x2="410" y2="271" stroke="#EAF2FA" stroke-width="0.2"/>
+<line x1="300" y1="280" x2="410" y2="280" stroke="#EAF2FA" stroke-width="0.2"/>
+<line x1="386" y1="262" x2="386" y2="289" stroke="#EAF2FA" stroke-width="0.2"/>
+<text x="302" y="266" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#9CC3E6" font-weight="normal" text-anchor="start">KUKLJICA ECO OASIS · DALMATIAN WORKS</text>
+<text x="302" y="269.8" font-family="Helvetica, Arial, sans-serif" font-size="3.6" fill="#EAF2FA" font-weight="bold" text-anchor="start">DALMATIAN EARTHSHIP</text>
+<text x="302" y="277.2" font-family="Helvetica, Arial, sans-serif" font-size="3.2" fill="#EAF2FA" font-weight="bold" text-anchor="start">Sections A, B, C, D</text>
+<text x="302" y="284" font-family="Helvetica, Arial, sans-serif" font-size="2.2" fill="#EAF2FA" font-weight="normal" text-anchor="start">Scale 1:200 / 1:125 on A3 · 21.12.2026</text>
+<text x="302" y="287.6" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#F2C46D" font-weight="normal" text-anchor="start">Vision, planned, not built. Not a permit drawing.</text>
+<text x="398" y="270" font-family="Helvetica, Arial, sans-serif" font-size="2.0" fill="#9CC3E6" font-weight="normal" text-anchor="middle">SHEET</text>
+<text x="398" y="279" font-family="Helvetica, Arial, sans-serif" font-size="6" fill="#EAF2FA" font-weight="bold" text-anchor="middle">A-03</text>
+<text x="398" y="286.5" font-family="Helvetica, Arial, sans-serif" font-size="1.8" fill="#9CC3E6" font-weight="normal" text-anchor="middle">Kukljica, Ugljan</text>
+</svg>

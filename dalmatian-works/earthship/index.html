@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dalmatian Earthship · Kukljica EcoOasis</title>
+<meta name="description" content="A Dalmatian Earthship for Kukljica Eco Oasis: Earthship systems in Dalmatian stone, lime, oak and glass, with a holm oak in the middle. A vision, planned, not built.">
+<meta property="og:title" content="Dalmatian Earthship · Kukljica EcoOasis"><meta property="og:description" content="A Dalmatian Earthship for Kukljica Eco Oasis: Earthship systems in Dalmatian stone, lime, oak and glass, with a holm oak in the middle. A vision, planned, not built."><meta property="og:image" content="img/still_01_high_over_headland.jpg">
+<link rel="icon" href="../../img/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="../../img/favicon.ico" sizes="16x16 32x32 48x48"><link rel="apple-touch-icon" href="../../img/apple-touch-icon.png"><meta name="theme-color" content="#0D1117">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500&display=swap&subset=latin,latin-ext" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--surface:#151b23;--line:#232c37;--text:#e6edf3;--muted:#8b949e;--olive:#7d8f4f;--adriatic:#2aa198;--ochre:#c8892f;--display:'Fraunces',Georgia,serif;--body:'IBM Plex Sans',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace}
+@media(prefers-color-scheme:light){:root{--bg:#f4f2ed;--surface:#e9e5db;--line:#d2ccbe;--text:#1a1f26;--muted:#5d6570}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}body{margin:0;background:var(--bg);color:var(--text);font:300 18px/1.65 var(--body)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navin{max-width:1180px;margin:0 auto;padding:0 22px;height:54px;display:flex;align-items:center;gap:18px}
+.mark{display:flex;align-items:center;gap:9px;color:var(--text);text-decoration:none;font:500 13px var(--mono);letter-spacing:.08em;white-space:nowrap}.mark b{color:var(--olive)}
+.crumb{color:var(--muted);font:400 13px var(--mono)}.crumb a{color:var(--muted);text-decoration:none}.crumb a:hover,.back:hover{color:var(--ochre)}
+.back{margin-left:auto;color:var(--muted);text-decoration:none;font:500 13px var(--mono)}
+.hero{position:relative;height:min(78vh,720px);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero img{width:100%;height:100%;object-fit:cover;display:block}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(13,17,23,.88))}
+.heroin{position:absolute;left:0;right:0;bottom:0;z-index:1;max-width:1180px;margin:0 auto;padding:0 22px 42px;color:#e6edf3}
+.eyebrow{font:500 12.5px var(--mono);letter-spacing:.18em;color:var(--ochre);text-transform:uppercase}
+.heroin h1{font:300 clamp(44px,8vw,86px)/1.0 var(--display);margin:10px 0 14px;letter-spacing:-.015em}
+.heroin p{max-width:720px;font-size:19px;margin:0;color:#d9dee4}.heroin .vis{display:inline-block;margin-top:14px;font:500 12px var(--mono);letter-spacing:.1em;border:1px solid rgba(255,255,255,.35);padding:4px 10px;border-radius:3px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:56px}
+aside{position:sticky;top:78px;align-self:start;padding:44px 0;display:flex;flex-direction:column;gap:9px}
+aside a{color:var(--muted);text-decoration:none;font:400 13px/1.35 var(--mono)}aside a:hover{color:var(--ochre)}
+main{padding:20px 0 90px;max-width:880px}
+h2{font:400 clamp(27px,4vw,40px)/1.12 var(--display);margin:70px 0 18px;padding-top:26px;border-top:1px solid var(--line)}
+.num{display:block;font:500 12.5px var(--mono);letter-spacing:.16em;color:var(--ochre);margin-bottom:10px}
+h3{font:600 21px/1.25 var(--display);margin:36px 0 10px}p,li{color:color-mix(in srgb,var(--text) 86%,var(--muted))}strong{font-weight:500;color:var(--text)}
+a{color:var(--adriatic)}ul,ol{padding-left:22px}li{margin:7px 0}ol li::marker{font:500 14px var(--mono);color:var(--olive)}ul li::marker{color:var(--olive)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin:18px 0;display:block;overflow-x:auto}th,td{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid var(--line)}
+th{font:500 12.5px var(--mono);letter-spacing:.06em;color:var(--ochre);text-transform:uppercase}
+figure{margin:28px 0}figure img{width:100%;display:block;border:1px solid var(--line);border-radius:4px;background:#0e3557}
+figcaption{font:400 13px/1.5 var(--mono);color:var(--muted);margin-top:8px}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gal figure{margin:0}
+.m3d{position:relative;aspect-ratio:16/10;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:#cfd6dc;margin:24px 0}
+.m3d .poster,.m3d canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.m3d button{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:500 14px var(--mono);letter-spacing:.06em;padding:12px 20px;border:0;border-radius:3px;background:var(--ochre);color:#111;cursor:pointer}
+.m3d .vis{position:absolute;left:12px;top:10px;font:500 12px var(--mono);color:#1a1f26;background:rgba(255,255,255,.7);padding:3px 8px;border-radius:3px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:30px 0}
+.card{display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;text-decoration:none;color:var(--text);background:var(--surface)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}.card div{padding:16px 18px}.card h3{margin:4px 0 6px}.card p{margin:0;font-size:15px}
+.card:hover{border-color:var(--ochre)}
+footer{border-top:1px solid var(--line);padding:30px 22px 50px;text-align:center;color:var(--muted);font:400 13px var(--mono)}
+@media(max-width:860px){.wrap{grid-template-columns:1fr;gap:0}aside{position:static;padding:26px 0 0;flex-direction:row;flex-wrap:wrap;gap:8px 16px}main{padding-top:6px}body{font-size:17px}.gal{grid-template-columns:1fr}.crumb{display:none}}
+</style></head><body>
+
+<nav><div class="navin"><a href="../../" class="mark"><img src="../../img/mark.svg" alt="" width="26" height="26">KUKLJICA <b>ECOOASIS</b></a>
+<span class="crumb"><a href="../">Dalmatian Works</a> › Dalmatian Earthship</span><a class="back" href="../../">← the whole site</a></div></nav>
+<header class="hero"><img src="img/still_01_high_over_headland.jpg" alt="High on the land, over the house to the headland and the islands"><div class="heroin"><div class="eyebrow">Dalmatian Works · 01</div>
+<h1>Dalmatian Earthship</h1><p>An Earthship by every system it has: thermal mass, earth shelter, a sun front, rain from the roof, its own water cells, power and food. A Dalmatian house by everything it is made of: stone from the land, lime, oak and glass. Zero tyres, zero clay. A huge oak in the middle.</p>
+<span class="vis">VISION · PLANNED, NOT BUILT</span></div></header>
+<div class="wrap"><aside><a href="#nutshell">The Earthship in a nutshell</a><a href="#design">Design: the site and the floor plan</a><a href="#blueprint">Blueprint and building plan</a><a href="#sheet">The prop sheet</a><a href="#model">The 3D model</a><a href="#sources">Sources</a><a href="img/DALMATIAN_EARTHSHIP_DRAWINGS.pdf">Drawings (PDF)</a></aside><main><section id="nutshell"><h2><span class="num">01</span>The Earthship in a nutshell</h2><h3>1.1 What an Earthship is</h3>
+<p>The Earthship is a house idea by the American architect Michael Reynolds (Solar Survival Architecture, Taos, New Mexico),
+written down in three books between 1990 and 1993 (<em>Earthship</em> Vol. 1 <em>How to Build Your Own</em>, Vol. 2 <em>Systems and
+Components</em>, Vol. 3 <em>Evolution Beyond Economics</em>). He compares it to Noah's ark: a vessel that keeps people alive on its
+own, without the grid, the water main, the sewer or the gas line. Six things make it one:</p>
+<ol>
+<li><strong>Thermal mass.</strong> Thick, heavy walls hold the earth's steady temperature and the day's sun, and give both back slowly.
+   In Taos the walls are old car tyres rammed full of earth, about 80 cm thick, stacked like bricks.</li>
+<li><strong>Earth shelter.</strong> The house is dug into a slope or bermed with earth on three sides (north, east, west). Only the
+   sun side is open. The earth around it stays near the year's mean temperature.</li>
+<li><strong>The sun front.</strong> A full-width glass front faces the sun (south in our hemisphere). Behind the glass is a greenhouse
+   corridor that is also the hallway and the heating duct.</li>
+<li><strong>Water from the sky.</strong> The roof is a catchment. Rain runs to cisterns buried in the berm, is filtered, and is used
+   once for washing, a second time in the greenhouse planters (grey water) and a third time to flush the toilet.</li>
+<li><strong>Own sewage.</strong> Toilet water (black water) goes to a sealed planted cell outside, where plants take the nutrients.
+   Nothing leaves the land.</li>
+<li><strong>Own power and food.</strong> Solar panels and batteries in a small "power organizing module"; food grows in the greenhouse
+   cells all year.</li>
+</ol>
+<h3>The "U" module (Vol. 1, chapter 3)</h3>
+<p>The building block is a horseshoe of mass walls, open to the sun: the <strong>U</strong>. Vol. 1 sets its limits: <strong>at most 18 feet
+(5.5 m) wide</strong> (the longest span timber beams can carry cheaply) and <strong>at most 26 feet (7.9 m) deep</strong> (deeper and the
+mass can no longer hold the air in the comfort zone). A house is a row of U's joined by the greenhouse corridor in front.
+Each U gets a skylight or vent at its back for light and for the hot air to leave.</p>
+<h3>How it is built (Vol. 1, chapters 4 to 9, in short)</h3>
+<ol>
+<li>Read the site: sun, slope, wind, water, soil. Turn the glass to the sun.</li>
+<li>Excavate into the slope, level the floor terraces, keep the soil for the berm.</li>
+<li>Build the U walls course by course (in Taos: tyres, each rammed with about 136 kg of earth with a sledgehammer).</li>
+<li>Cap the walls with a bond beam (a wooden or concrete ring that ties them together).</li>
+<li>Set the roof beams (vigas, round logs) across the U, deck them, insulate, waterproof.</li>
+<li>Build the greenhouse front: a timber frame, sloped or upright glass.</li>
+<li>Berm earth against the back and sides, with insulation and a moisture skin between earth and wall.</li>
+<li>Put in the systems: cisterns, the water organizing module (filter, pump), grey water planters, black water cell,
+   power module.</li>
+<li>Finish: plaster the walls, lay floors, plant the greenhouse.</li>
+</ol>
+<h3>What the critics found (Rachel Preston Prinz, <em>Hacking the Earthship</em>, 2015)</h3>
+<p>The Taos design was made for a cold, dry, very sunny high desert. Built elsewhere it showed known faults, which this
+design avoids from the first line:</p>
+<ul>
+<li><strong>Overheating.</strong> Sloped glass with no roof overhang works like a solar oven; Earthships in warm places overheat for
+  much of the year. The Valencia (Spain) Earthship had to add outside shades over its windows. Vol. 1 itself says that in
+  a <em>temperate</em> climate the glass does not need to slope and an overhang may shade the summer sun.</li>
+<li><strong>Damp and mould</strong> in humid air: water condenses on cool walls inside. Ventilation must be designed in, not added.</li>
+<li><strong>Cold floors and thermal bridges</strong> where the floor or the walls touch the cold ground without insulation.</li>
+<li><strong>Grey water smell</strong> from the kitchen sink: take the kitchen sink out of the planter loop, or give it a grease trap.</li>
+</ul>
+<h3>1.2 Why Kukljica is a different place</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Taos, New Mexico</th>
+<th>Kukljica, Ugljan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Climate</td>
+<td>high desert, 2 100 m, cold winters, very dry</td>
+<td>Mediterranean coast, sea level to 47 m on our land, mild wet winters, hot dry summers</td>
+</tr>
+<tr>
+<td>Rain</td>
+<td>about 300 mm a year</td>
+<td>about 1 100 to 1 300 mm a year (Zadar station), almost none in July and August</td>
+</tr>
+<tr>
+<td>Problem to solve</td>
+<td>keep warm</td>
+<td>keep cool in summer, store winter rain for the dry months, keep dry in the bura winter</td>
+</tr>
+<tr>
+<td>Wind</td>
+<td></td>
+<td>bura from the north-east in winter (cold, gusty), maestral from the north-west on summer afternoons (cooling)</td>
+</tr>
+<tr>
+<td>What lies on the ground</td>
+<td>earth, sand, dump tyres</td>
+<td>limestone everywhere, old dry-stone walls (gromače), olive and holm oak</td>
+</tr>
+</tbody>
+</table>
+<p>So we keep every Earthship <em>system</em> and change the <em>body</em>: the mass is stone instead of tyres, the glass stands upright
+under a shading overhang, and ventilation is designed for the summer, not added later.</p>
+<h3>1.3 The Dalmatian adaptation: stone, lime, wood, glass</h3>
+<p>Marko's rules for this house: <strong>zero tyres, zero clay, nothing imported</strong>. First what is on the land, then the Croatian
+market. Reused wood is welcome.</p>
+<p><strong>The wall is a bunja wall.</strong> The Dalmatian bunja (kažun in Istria, trim on Krk) is a round field hut of dry stone with
+a corbelled stone-slab roof. The restored Brač bunja of Ana Reić (Ložišća, Brač) has <strong>80 cm walls of hand-dressed island
+stone and a stone-slab roof built the old way</strong>; she doubled its insulation, and with the first bura of the year outside
+"not the smallest sound" came in. Eighty centimetres is the thickness of a rammed-tyre wall. The two traditions meet: the
+bunja already <em>is</em> thermal mass. Our walls are two faces of dressed limestone with a rubble core, laid in <strong>lime mortar</strong>
+(the dry-stone look outside, lime inside the joints so the wall is airtight and carries the roof).</p>
+<p><strong>The U becomes a horseshoe bunja.</strong> A bunja is a circle; an Earthship room is a U. Cut the bunja open on the sun side and
+glaze the opening: that is the U, and that is how the bunja is redesigned to look and work like an Earthship. The low
+stone-slab cone of the bunja stays as the roof of each U, so the house reads as a row of bunje stepping down the hill,
+joined by one glass front.</p>
+<p><strong>No clay.</strong> The berm against the back walls is the stony soil and broken rock from our own excavation, behind a drainage
+layer; nothing is plastered with clay. Inside, walls are lime-plastered (lime breathes, takes up moisture and gives it
+back, and does not feed mould).</p>
+<h3>Material table: Earthship part -&gt; our material -&gt; source</h3>
+<table>
+<thead>
+<tr>
+<th>Earthship part (Taos)</th>
+<th>Dalmatian Earthship</th>
+<th>Source (land first, then Croatia)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rammed-earth tyre walls (mass)</td>
+<td>80 cm limestone wall: dressed faces, rubble core, lime mortar</td>
+<td><strong>The land</strong>: stone from the excavation and from fallen gromače and terrace walls; Ugljan is limestone and dolomite of the Dinaric belt (Ravni Kotari synclinorium)</td>
+</tr>
+<tr>
+<td>Cement mortar and concrete</td>
+<td>Lime mortar (slaked lime + local stone sand); hydraulic lime only where it must set wet (footings, cistern)</td>
+<td>Croatian lime: traditional kilns are being revived on the coast; industrial lime from Croatian plants (check the nearest Dalmatian supplier)</td>
+</tr>
+<tr>
+<td>Earth berm on three sides</td>
+<td>Excavated stony soil and rock against the back and the uphill end, over a drainage layer of broken stone</td>
+<td><strong>The land</strong> (cut and fill balanced on the site)</td>
+</tr>
+<tr>
+<td>Rigid foam insulation in the berm</td>
+<td>Sheep wool batts behind the stone in the roof and a 10 cm wool layer in the berm cavity; a lime-washed stone dry layer</td>
+<td>Croatian island sheep wool (about 900 t a year in Croatia, mostly wasted); washed and treated</td>
+</tr>
+<tr>
+<td>Vigas (round log beams)</td>
+<td>Oak and holm oak beams, reused timber where found</td>
+<td>Reused beams from old Dalmatian houses; new oak from Croatian state forests (Hrvatske šume, FSC certified)</td>
+</tr>
+<tr>
+<td>Plywood roof deck, plastic sheeting</td>
+<td>Timber boards, a breathable roof membrane, then the stone-slab cone of the bunja on battens</td>
+<td>Croatian sawn timber; stone slabs (škrilje) from the land and the island</td>
+</tr>
+<tr>
+<td>Sloped glass greenhouse</td>
+<td>Upright double glazing in oak frames, with a 1.2 m roof overhang and outside wooden shutters (škure)</td>
+<td>Insulated glass units made in Croatia; oak joinery from a Croatian carpenter</td>
+</tr>
+<tr>
+<td>Bond beam (concrete ring)</td>
+<td>Oak ring beam set in lime mortar on the wall top</td>
+<td>Croatian oak</td>
+</tr>
+<tr>
+<td>Cisterns (plastic or concrete)</td>
+<td>Stone-vaulted cisterns with lime-hydraulic render (the old Dalmatian gustirna)</td>
+<td><strong>The land</strong> (stone), Croatian hydraulic lime</td>
+</tr>
+<tr>
+<td>Water organizing module</td>
+<td>Same: filter, pump, pressure tank</td>
+<td>Croatian market</td>
+</tr>
+<tr>
+<td>Grey water planters</td>
+<td>Same, lined with stone and a liner; kitchen sink kept out of the loop (Prinz)</td>
+<td><strong>The land</strong> (stone, gravel), liner from the Croatian market</td>
+</tr>
+<tr>
+<td>Black water botanical cell</td>
+<td>Same: sealed septic tank, then a planted stone cell outside, down the slope</td>
+<td><strong>The land</strong>, tank from the Croatian market</td>
+</tr>
+<tr>
+<td>Solar power module</td>
+<td>PV on the roof terrace, batteries in the small power bunja at the east end</td>
+<td>PV modules made in Croatia (Solvis, Varaždin, the country's only module maker); batteries and inverter from the Croatian market</td>
+</tr>
+<tr>
+<td>Tyre and can floors</td>
+<td>Stone-flag floors (kamene ploče) on a lime bed over a wool and stone-chip layer</td>
+<td><strong>The land</strong></td>
+</tr>
+<tr>
+<td>Earth plaster</td>
+<td>Lime plaster and lime wash</td>
+<td>Croatian lime</td>
+</tr>
+<tr>
+<td>Cooling tubes</td>
+<td>Earth tubes in the berm (fired pipe, not plastic where possible) + the maestral through roof vents</td>
+<td>Croatian market</td>
+</tr>
+</tbody>
+</table>
+<h3>What changes in the climate design</h3>
+<ul>
+<li><strong>Glass upright, overhang 1.2 m.</strong> At 44° N the summer noon sun stands about 69° high and the winter noon sun about 22°.
+  A 1.2 m overhang over 2.8 m of upright glass shades the glass fully at summer noon and lets almost all of the winter
+  sun in (only the top 0.5 m is in shade at winter noon). Outside shutters (škure) close the rest.</li>
+<li><strong>The front turned 20° west of south (azimuth 200)</strong>: inside the 15 to 20° Earthships allow, and it looks over the bay,
+  Golac and the islands towards the open sea.</li>
+<li><strong>Ventilation first.</strong> Every U has a vent at the top of its back wall; the greenhouse has low vents in front. In summer
+  the maestral and the stack effect pull hot air out at night (night flushing), and the stone stays cool all day.</li>
+<li><strong>The bura side is closed.</strong> The north-east and the uphill end are under the berm: the winter wind passes over the house.</li>
+<li><strong>Water for the dry months.</strong> About 1 100 mm a year falls on the roof; a 400 m² roof catches roughly 350 m³ in a normal
+  year (with 80 % caught). The cisterns are sized for the four dry months (see the design chapter).</li>
+</ul>
+</section><section id="design"><h2><span class="num">02</span>Design: the site and the floor plan</h2><figure class="wide"><a href="img/A-01_site_plan.svg"><img src="img/A-01_site_plan.svg" alt="A-01 Site plan, 1:1000 on A3: a little below the yoga meadow, the glass facing azimuth 200" loading="lazy"></a><figcaption>A-01 Site plan, 1:1000 on A3: a little below the yoga meadow, the glass facing azimuth 200</figcaption></figure><figure class="wide"><a href="img/A-02_floor_plan.svg"><img src="img/A-02_floor_plan.svg" alt="A-02 Floor plan, 1:125 on A3: six stone U's, the oak court, the greenhouse, the power bunja" loading="lazy"></a><figcaption>A-02 Floor plan, 1:125 on A3: six stone U's, the oak court, the greenhouse, the power bunja</figcaption></figure><table>
+<thead>
+<tr>
+<th></th>
+<th>Room</th>
+<th>Clear size</th>
+<th>Floor</th>
+<th>Ceiling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>U1</td>
+<td>Sleeping room and bath</td>
+<td>5.4 x 7.2 m</td>
+<td>13.3 m</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>U2</td>
+<td>Living room and kitchen</td>
+<td>5.4 x 7.6 m</td>
+<td>13.3 m</td>
+<td>3.2</td>
+</tr>
+<tr>
+<td>OAK</td>
+<td>The oak court</td>
+<td>11.0 x 9.0 m</td>
+<td>14.8 m</td>
+<td>open sky</td>
+</tr>
+<tr>
+<td>U3</td>
+<td>Meeting room</td>
+<td>5.4 x 7.6 m</td>
+<td>16.3 m</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>U4</td>
+<td>Audio studio</td>
+<td>5.4 x 7.0 m</td>
+<td>17.8 m</td>
+<td>3.4</td>
+</tr>
+<tr>
+<td>U5</td>
+<td>Video studio</td>
+<td>5.4 x 7.9 m</td>
+<td>18.8 m</td>
+<td>4.2</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Greenhouse</strong> along the whole front: 3.0 m deep, 43.6 m long; hall, warm-air duct, two grey water
+  planter cells, stairs at every level step.</li>
+<li><strong>The oak court</strong> in the middle: an open round court 11 m across, the holm oak
+  (Quercus ilex, crnika, native here; plan v2's "one tree" is also a holm oak) in its centre, a stone bench ring round its
+  root zone. A tree needs sky and rain, so the court has no roof; the greenhouse passes in front of it as a glass bridge.
+  A huge oak is either an existing tree we build round (the first job on site is to look for one) or a young holm oak
+  planted on day one, the court sized for its crown at about 40 years (crown radius 7.5 m).</li>
+<li><strong>Living:</strong> sleeping room with the bath (west, the warmest evening light), living room and kitchen next to the court.</li>
+<li><strong>Meeting room:</strong> opens with glass doors onto the court; a circle of twelve seats.</li>
+<li><strong>Audio studio:</strong> dug deepest into the hill, room in a room (an inner timber shell on rubber, sheep wool between),
+  wooden slat diffusers on the round back wall (a round wall focuses sound; the diffusers break it up).</li>
+<li><strong>Video studio:</strong> the highest ceiling (4.2 m), the round back wall plastered smooth as a
+  cyclorama, shutters to black out the greenhouse light.</li>
+<li><strong>Power and water bunja:</strong> a small round bunja behind the sleeping room: batteries, inverter, the water organizing
+  module (filter, pump). The pair idea of the bunja: one for living, one for energy and water.</li>
+<li><strong>Cisterns:</strong> two stone-vaulted cisterns in the berm behind the meeting room and the audio studio, 60 m3 together.</li>
+<li><strong>Black water cell:</strong> below the west end, downhill of the septic tank.</li>
+</ul>
+<h3>Water and power, first numbers (to size properly with an engineer)</h3>
+<ul>
+<li>Roof catchment 439 m2; at 1 100 mm a year and 80 % caught, about 386 m3 a year.</li>
+<li>Two people and the studios use about 100 to 150 litres a day for washing (grey water then feeds the planters, then the
+  toilet): 15 m3 for a 100-day dry summer. 60 m3 of storage covers that with a margin for the garden.</li>
+<li>PV awning over the glass: about 24 modules (about 10 kWp), Croatian-made; batteries in the power bunja. Sizes are
+  NOT decided; these are first guesses for the drawings.</li>
+</ul></section><section id="blueprint"><h2><span class="num">03</span>Blueprint and building plan</h2><p>The drawing set, A3, blueprint style, dimensioned in metres. All five sheets in one file: <a href="img/DALMATIAN_EARTHSHIP_DRAWINGS.pdf">DALMATIAN_EARTHSHIP_DRAWINGS.pdf</a>. Every sheet is drawn by a script from one geometry, the same one the 3D model is built from.</p><figure class="wide"><a href="img/A-03_sections.svg"><img src="img/A-03_sections.svg" alt="A-03 Sections: the long section through the rooms; across the living room, the oak court and the audio studio, with the noon sun of June and December" loading="lazy"></a><figcaption>A-03 Sections: the long section through the rooms; across the living room, the oak court and the audio studio, with the noon sun of June and December</figcaption></figure><figure class="wide"><a href="img/A-04_elevations.svg"><img src="img/A-04_elevations.svg" alt="A-04 Elevations: south (the glass), north (the berm), east and west" loading="lazy"></a><figcaption>A-04 Elevations: south (the glass), north (the berm), east and west</figcaption></figure><figure class="wide"><a href="img/A-05_building_plan.svg"><img src="img/A-05_building_plan.svg" alt="A-05 Building plan: eleven phases, about two years" loading="lazy"></a><figcaption>A-05 Building plan: eleven phases, about two years</figcaption></figure><p>About two years with a small team and volunteers, season by season: stone and
+earth work from October to May (no heat, no fire risk), glass and roofs before the autumn rain.</p>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>What</th>
+<th>Steps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>Permission and survey</td>
+<td>Planning law check, land access; a 0.5 m survey of the site; test pits for rock and soil; look for an existing oak to build round; a structural engineer for the stone spans, the cisterns and the seismic zone.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Gather stone and timber</td>
+<td>Sort stone from the excavation and fallen gromače: face stones, rubble, roof slabs. Find reused beams in old Dalmatian houses. Order oak, lime, sheep wool, glass units.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Excavation and terraces</td>
+<td>Cut the floor terraces (13.3 / 14.8 / 16.3 / 17.8 / 18.8 m); keep every stone and all the soil for the berm; drainage trench behind the back walls.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Footings and cisterns</td>
+<td>Stone footings on rock in hydraulic lime; two vaulted cisterns; septic tank and the black water cell.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Stone walls</td>
+<td>The six horseshoe walls course by course, 80 cm, lime mortar, through-stones every metre; oak ring beams on top.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Roofs</td>
+<td>Oak rafters, boards, 20 cm sheep wool, a breathable membrane, the stone-slab cone in stepped rings; a vent at the top of each U; the greenhouse roof.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Glass front</td>
+<td>Oak frames, upright double glazing, outside shutters (škure); the PV awning on oak brackets.</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Berm</td>
+<td>Drainage layer, wool layer, back-fill with stone and stony soil up to the wall tops; earth tubes; plant the berm (rosemary, immortelle, myrtle).</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Systems</td>
+<td>Water organizing module, grey water cells, plumbing, the power bunja (batteries, inverter, wiring).</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Finishes and studios</td>
+<td>Lime plaster, stone floors on a lime bed; the audio room in a room; the video cyclorama; kitchen and bath.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>The oak and the garden</td>
+<td>Plant the court (or finish round the existing oak), greenhouse beds, the front terrace.</td>
+</tr>
+</tbody>
+</table></section><section id="sheet"><h2><span class="num">04</span>The prop sheet</h2><p>The building from every side, as a character sheet shows a figure: front, back, both sides, from above, and five details: the stone wall, the glass front, the roof cone, the oak, the greenhouse cells.</p><figure class="wide"><a href="img/prop_sheet.jpg"><img src="img/prop_sheet.jpg" alt="Prop sheet: renders of the Blender model on the true terrain of the land" loading="lazy"></a><figcaption>Prop sheet: renders of the Blender model on the true terrain of the land</figcaption></figure></section><section id="model"><h2><span class="num">05</span>The 3D model</h2><p>Turn the house with a finger or the mouse. The model is the house alone; the pictures below show it on the land, rendered in Blender on the DGU elevation model and the DGU orthophoto 2021/22 (credit DGU), the islands from EU-DEM.</p><div id="es3d" class="m3d"><img class="poster" src="img/poster.jpg" alt="The Dalmatian Earthship, three-quarter view"><button id="es3dopen">Open 3D model</button><span class="vis">Vision: planned, not built</span></div><div class="gal"><figure class=""><a href="img/still_04_front_afternoon.jpg"><img src="img/still_04_front_afternoon.jpg" alt="The glass front in the afternoon sun: six stone cones and the oak" loading="lazy"></a><figcaption>The glass front in the afternoon sun: six stone cones and the oak</figcaption></figure><figure class=""><a href="img/still_02_from_the_yoga_meadow.jpg"><img src="img/still_02_from_the_yoga_meadow.jpg" alt="From the yoga deck: the house lies below, the sea beyond its roofs" loading="lazy"></a><figcaption>From the yoga deck: the house lies below, the sea beyond its roofs</figcaption></figure><figure class=""><a href="img/still_05_drone_from_the_bay.jpg"><img src="img/still_05_drone_from_the_bay.jpg" alt="From above the bay: the berm, the cones, the solar awning" loading="lazy"></a><figcaption>From above the bay: the berm, the cones, the solar awning</figcaption></figure><figure class=""><a href="img/still_03_from_celinjak_summit.jpg"><img src="img/still_03_from_celinjak_summit.jpg" alt="From the summit of Čelinjak: the house on the hill above the bay" loading="lazy"></a><figcaption>From the summit of Čelinjak: the house on the hill above the bay</figcaption></figure></div></section><section id="sources"><h2><span class="num">06</span>Sources</h2>
+<ul>
+<li>Michael Reynolds, <em>Earthship</em> Vol. 1 <em>How to Build Your Own</em> (1990), Vol. 2 <em>Systems and Components</em> (1991), Vol. 3
+  <em>Evolution Beyond Economics</em> (1993), Solar Survival Press, Taos. U module limits: Vol. 1, chapter 3; climate notes on
+  the temperate and hot humid climates: Vol. 1, chapter 2; stepped Earthships on slopes: Vol. 3, chapter 1.</li>
+<li>Rachel Preston Prinz, <em>Hacking the Earthship: In Search of an Earth-Shelter that Works for Everybody</em> (2015): overheating,
+  known issues of the Valencia, Brighton, Zwolle and Fife builds.</li>
+<li>Tanja Šimundić Bendić, "U masliniku pokraj Ložišća: bunja za gušte" (on Ana Reić's bunja, Brač), newspaper article, photos Joško Ponoš / CROPIX.</li>
+<li>Ugljan geology: <a href="https://en.wikipedia.org/wiki/Ugljan">Ugljan, Wikipedia</a>; Ugljan geology papers in Hrčak
+  (<a href="https://hrcak.srce.hr/en/89781">hrcak.srce.hr/en/89781</a>); Croatian dimension stone review
+  (<a href="https://www.proquest.com/docview/215040799">ProQuest 215040799</a>).</li>
+<li>Lime: <a href="https://www.croatiaweek.com/reviving-an-ancient-method-of-making-lime-in-croatia/">Reviving an ancient method of making lime in Croatia, Croatia Week</a>;
+  <a href="https://www.indexbox.io/store/croatia-lime-market-analysis-forecast-size-trends-and-insights/">Croatia lime market, IndexBox</a>.</li>
+<li>Timber: <a href="https://adria-balkan.fsc.org/en/fsc-in-the-adria-balkan-region/cro">FSC in Croatia</a> (Hrvatske šume, over 2 million ha certified).</li>
+<li>Glass: <a href="https://investcroatia.gov.hr/supplier/press-glass-d-o-o/">Press Glass d.o.o., InvestCroatia</a>;
+  <a href="https://www.glassonweb.com/news/gorica-staklo-croatia-automation-efficiency-and-productivity-thanks-forel-solutions">Gorica Staklo, glassonweb</a>.</li>
+<li>Wool: <a href="https://www.croatiaweek.com/croatia-sheep-wool-organic-fertiliser/">Croatia sheep wool, Croatia Week</a>;
+  "Wool, a neglected raw material in Croatia", <a href="https://hrcak.srce.hr/clanak/312197">Hrčak</a>;
+  wool as insulation: <a href="https://www.mdpi.com/2071-1050/12/3/761">MDPI Sustainability 12/761</a>.</li>
+<li>Solar: <a href="https://solvis.hr/en/pv-modules/">Solvis PV modules</a>; <a href="https://www.tresor.economie.gouv.fr/Articles/2024/03/05/visite-de-l-usine-de-modules-photovoltaiques-solvis-a-varazdin">French Treasury visit report, 2024</a>.</li>
+<li>Rain: <a href="https://climatestotravel.com/climate/croatia/zadar">Zadar climate, climatestotravel</a>; check against DHMZ station data.</li>
+</ul>
+<p>Open, to check before any build: the exact lime supplier nearest Zadar, glass supplier in Dalmatia, a structural engineer
+for the stone spans and the seismic zone, and the planning law for building on this land.</p></section></main></div>
+<footer>© 2026 Mantra Productions · Dalmatian Works · A vision. Nothing is built yet.</footer>
+<script type="importmap">{"imports":{"three":"../../model3d/three/three.module.js","three/addons/":"../../model3d/three/addons/"}}</script>
+<script type="module">
+const box = document.getElementById('es3d'), btn = document.getElementById('es3dopen');
+async function open3d() {
+  btn.textContent = 'Loading…'; btn.disabled = true;
+  const THREE = await import('three');
+  const { GLTFLoader } = await import('three/addons/loaders/GLTFLoader.js');
+  const { DRACOLoader } = await import('three/addons/loaders/DRACOLoader.js');
+  const { OrbitControls } = await import('three/addons/controls/OrbitControls.js');
+  const r = new THREE.WebGLRenderer({ antialias: true }); r.setPixelRatio(Math.min(devicePixelRatio, matchMedia('(pointer:coarse)').matches ? 1.5 : 2));
+  r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping; r.shadowMap.enabled = true;
+  const sc = new THREE.Scene(); sc.background = new THREE.Color(0xcfd8e0);
+  const cam = new THREE.PerspectiveCamera(35, 1, 0.5, 2000);
+  sc.add(new THREE.HemisphereLight(0xdfe9f5, 0x6b5a46, 1.4));
+  const sun = new THREE.DirectionalLight(0xfff0dc, 2.6); sun.position.set(-60, 40, -45); sc.add(sun);
+  const gl = new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('../../model3d/three/addons/libs/draco/'));
+  const g = await gl.loadAsync('dalmatian_earthship.glb?v=28eff02a'); sc.add(g.scene);
+  const bb = new THREE.Box3().setFromObject(g.scene), c = bb.getCenter(new THREE.Vector3()), s = bb.getSize(new THREE.Vector3()).length();
+  const ctl = new OrbitControls(cam, r.domElement); ctl.target.copy(c); ctl.enableDamping = true; ctl.maxPolarAngle = 1.45;
+  ctl.minDistance = s * 0.25; ctl.maxDistance = s * 2.5;
+  cam.position.set(c.x - s * 0.45, c.y + s * 0.3, c.z + s * 0.55);
+  box.querySelector('.poster').remove(); btn.remove(); box.prepend(r.domElement);
+  const fit = () => { const w = box.clientWidth, h = box.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+  new ResizeObserver(fit).observe(box); fit();
+  r.setAnimationLoop(() => { ctl.update(); r.render(sc, cam); });
+  window.__es3d = { scene: sc, bytes: g.parser ? 1 : 0 };
+}
+btn.addEventListener('click', () => open3d().catch(e => { btn.textContent = '3D could not load'; console.error(e); }));
+</script>
+</body></html>
