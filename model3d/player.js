@@ -177,7 +177,6 @@ function home() { fly(HOME.pos, HOME.target); }
 /* ---------------- gardens: one at a time, loaded on the first click (model3d/gardens/<id>.glb, gardens.json) ---------------- */
 const gardens = {};            // id -> THREE.Group once loaded
 let gindex = null, current = '';
-const vision = box.querySelector('.m3dvision');
 const gname = document.getElementById('m3dgname'), gd1 = document.getElementById('m3dgd1'), gd2 = document.getElementById('m3dgd2');
 const txt = k => { try { const l = document.documentElement.lang === 'hr' ? 'hr' : 'en'; return (T[l] && T[l][k]) || ''; } catch (e) { return ''; } };
 function label(id) {
@@ -191,7 +190,7 @@ async function index() {
 }
 function showOnly(id) {
   for (const [k, g] of Object.entries(gardens)) g.visible = k === id;
-  vision.hidden = !id; dirty = true;
+  dirty = true;
 }
 function loadGarden(id) {
   if (gardens[id] || !gltf) return Promise.resolve();
@@ -293,7 +292,7 @@ window.__m3d = { get model() { return model; }, get camera() { return camera; },
                  get gardensLoaded() { return Object.keys(gardens); }, startTour, get touring() { return !!tour; } };
 
 /* ================= the bunja pair (#bp3d): a second, small scene of the same module =================
-   model3d/bunja_pair.glb, built by BLENDER_PROJECTS/KUKLJICA_BUNJA_PAIR tools/build_pair.py (vision: planned, not built).
+   model3d/bunja_pair.glb, built by BLENDER_PROJECTS/KUKLJICA_BUNJA_PAIR tools/build_pair.py.
    Nodes the player uses: living_roof, energy_roof, solar_panels (hidden by "Open roof"), the parts of the legend
    (PARTS) and the empties hs_<part> (the numbered dots). Loads when the panel comes near the screen or on a click. */
 const pairBox = document.getElementById('bp3d');

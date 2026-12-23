@@ -68,7 +68,7 @@ S.append(("model", "The 3D model",
           '<p>Turn the house with a finger or the mouse. The model is the house alone; the pictures below show it on the land, '
           'rendered in Blender on the DGU elevation model and the DGU orthophoto 2021/22 (credit DGU), the islands from EU-DEM.</p>'
           '<div id="es3d" class="m3d"><img class="poster" src="img/poster.jpg" alt="The Dalmatian Earthship, three-quarter view"><button id="es3dopen">Open 3D model</button>'
-          '<span class="vis">Vision: planned, not built</span></div>'
+          '</div>'
           + f'<div class="gal">{gal}</div>'))
 S.append(("sources", "Sources", ch1_src))
 toc = "".join(f'<a href="#{i}">{t}</a>' for i, t, _ in S)
@@ -127,15 +127,15 @@ def head(**k):
     s = HEAD
     for a, v in k.items(): s = s.replace('%(' + a + ')s', v)
     return s
-FOOT = '<footer>© 2026 Mantra Productions · Dalmatian Works · A vision. Nothing is built yet.</footer>\n'
+FOOT = '<footer>© 2026 Mantra Productions · Dalmatian Works</footer>\n'
 
-desc = "A Dalmatian Earthship for Kukljica Eco Oasis: Earthship systems in Dalmatian stone, lime, oak and glass, with a holm oak in the middle. A vision, planned, not built."
+desc = "A Dalmatian Earthship for Kukljica Eco Oasis: Earthship systems in Dalmatian stone, lime, oak and glass, with a holm oak in the middle."
 page = head(t="Dalmatian Earthship", d=desc, r="../../", og="img/" + hero_n + ".jpg") + f'''
 <nav><div class="navin"><a href="../../" class="mark"><img src="../../img/mark.svg" alt="" width="26" height="26">KUKLJICA <b>ECOOASIS</b></a>
 <span class="crumb"><a href="../">Dalmatian Works</a> › Dalmatian Earthship</span><a class="back" href="../../">← the whole site</a></div></nav>
 <header class="hero"><img src="img/{hero_n}.jpg" alt="{hero_c}"><div class="heroin"><div class="eyebrow">Dalmatian Works · 01</div>
 <h1>Dalmatian Earthship</h1><p>An Earthship by every system it has: thermal mass, earth shelter, a sun front, rain from the roof, its own water cells, power and food. A Dalmatian house by everything it is made of: stone from the land, lime, oak and glass. Zero tyres, zero clay. A huge oak in the middle.</p>
-<span class="vis">VISION · PLANNED, NOT BUILT</span></div></header>
+</div></header>
 <div class="wrap"><aside>{toc}<a href="img/DALMATIAN_EARTHSHIP_DRAWINGS.pdf">Drawings (PDF)</a></aside><main>{body}</main></div>
 {FOOT}<script type="importmap">{{"imports":{{"three":"../../model3d/three/three.module.js","three/addons/":"../../model3d/three/addons/"}}}}</script>
 <script type="module">
@@ -170,13 +170,13 @@ btn.addEventListener('click', () => open3d().catch(e => {{ btn.textContent = '3D
 '''
 open(os.path.join(E, "index.html"), "w", encoding="utf-8").write(page)
 
-sdesc = "Dalmatian Works: buildings and crafts of Kukljica Eco Oasis in Dalmatian stone, lime and wood. A vision, planned, not built."
+sdesc = "Dalmatian Works: buildings and crafts of Kukljica Eco Oasis in Dalmatian stone, lime and wood."
 sec = head(t="Dalmatian Works", d=sdesc, r="../", og="earthship/img/" + hero_n + ".jpg") + f'''
 <nav><div class="navin"><a href="../" class="mark"><img src="../img/mark.svg" alt="" width="26" height="26">KUKLJICA <b>ECOOASIS</b></a>
 <span class="crumb">Dalmatian Works</span><a class="back" href="../">← the whole site</a></div></nav>
 <div class="wrap" style="grid-template-columns:1fr"><main style="max-width:1000px;padding-top:50px">
 <div class="eyebrow">Kukljica Eco Oasis</div><h1 style="font:300 clamp(44px,8vw,80px)/1.02 var(--display);margin:10px 0 18px">Dalmatian Works</h1>
-<p style="font-size:20px;max-width:760px">What we design for the land, made the way the island has always built: dry stone and lime, oak and slab, the bunja and the gromača, joined with what works today. Each work is drawn, modelled and planned before a stone is moved. A vision: nothing is built yet.</p>
+<p style="font-size:20px;max-width:760px">What we design for the land, made the way the island has always built: dry stone and lime, oak and slab, the bunja and the gromača, joined with what works today. Each work is drawn, modelled and planned before a stone is moved.</p>
 <div class="cards"><a class="card" href="earthship/"><img src="earthship/img/{STILLS[1][0]}.jpg" alt=""><div><div class="eyebrow">01</div><h3>Dalmatian Earthship</h3>
 <p>The Earthship of Michael Reynolds, rebuilt in Dalmatian stone, lime, oak and glass, a little below the yoga meadow, a huge oak in the middle. Home, studios, meeting room, greenhouse.</p></div></a></div>
 </main></div>
