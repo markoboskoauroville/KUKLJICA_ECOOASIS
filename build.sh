@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 rm -rf dist && mkdir -p dist
-cp index.html dist/
+cp index.html image-fullscreen.js dist/
 cp -r img dist/
 cp -r tri dist/
 cp -r mantra dist/
